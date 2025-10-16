@@ -38,8 +38,8 @@ Aquí encontrarás toda la información relacionada con la planificación, desar
 | [🗓️ Actas](./Actas) | Registro de reuniones y decisiones tomadas |
 | [🔄 Iteraciones](./Iteraciones) | Planificación, progreso y resultados de cada iteración |
 | [📄 Documentos](./Documentos) | Documentación técnica y de gestión del proyecto |
-| [🧠 Autoevaluación](./autoevaluación) | Valoración y reflexión del trabajo en equipo |
-| [🔗 Repositorios](./repositorios) | Enlaces a los repositorios de código |
+| [🧠 Autoevaluación](./Autoevaluación) | Valoración y reflexión del trabajo en equipo |
+| [🔗 Repositorios](./Repositorios) | Enlaces a los repositorios de código |
 
 ---
 
