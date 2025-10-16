@@ -1,20 +1,58 @@
+# 🏫 Universidad de Castilla-La Mancha
 
-# 🧾 Wiki del Proyecto
+![Logo UCLM](https://campusvirtual.uclm.es/pluginfile.php/1/core_admin/logocompact/300x300/1760604903/Logo_UCLM_40.png)
 
-Bienvenido a la documentación colaborativa del equipo.
 
 ---
 
-## 📚 Secciones principales
+## 🧭 Navegación Rápida
 
-### 📝 Actas
-- [Actas](./Actas)
+[🏠 Inicio](./Home) | [🗓️ Actas](./Actas) | [🔄 Iteraciones](./Iteraciones) | [📄 Documentos](./Documentos)
 
+---
 
-### 📖 Documentación
-- [Documentación](./Documentación)
+# 💡 Proyecto ISO2 – Ingeniería del Software II - Grupo B3
 
+Bienvenidos a la wiki del proyecto desarrollado para la asignatura **Ingeniería del Software II**.  
+Aquí encontrarás toda la información relacionada con la planificación, desarrollo, documentación y seguimiento del trabajo del equipo.
 
-### 🧑‍🤝‍🧑 Equipo
-- [Integrantes](./Integrantes)
+---
+
+## 👥 Equipo de Desarrollo
+
+| Nombre | Rol | GitHub |
+|--------|------|--------|
+| Akil Espadas | Diseñador | [AkilEspa](https://github.com/AkilEspa) |
+| Darío López | Implementador | [DarioLopez6](https://github.com/DarioLopez6) |
+| Jose Antonio Estévez | Implementador | [Jose-Antonio-Estevez-Lopez](https://github.com/Jose-Antonio-Estevez-Lopez) |
+| Jose Felix Barba | Analista  | [JoseFelixBarbRoj](https://github.com/JoseFelixBarbRoj) |
+| Manuel Grillo | Diseñador | [ManuelGrilloNavas](https://github.com/ManuelGrilloNavas) |
+| Rafael García | Tester | [Rafags04](https://github.com/Rafags04) |
+
+---
+
+## 📁 Estructura de la Wiki
+
+| Sección | Descripción |
+|----------|--------------|
+| [🗓️ Actas](./Actas) | Registro de reuniones y decisiones tomadas |
+| [🔄 Iteraciones](./Iteraciones) | Planificación, progreso y resultados de cada iteración |
+| [📄 Documentos](./Documentos) | Documentación técnica y de gestión del proyecto |
+| [🧠 Autoevaluación](./autoevaluación) | Valoración y reflexión del trabajo en equipo |
+| [🔗 Repositorios](./repositorios) | Enlaces a los repositorios de código |
+
+---
+
+## 🔗 Repositorios del Proyecto
+
+| Módulo | Descripción | Enlace |
+|--------|--------------|--------|
+| Repo 1 | ... | ... |
+| Repo 2 | ... | ... |
+| Repo 3 | ... | ... |
+
+---
+
+> ✨ *“Esperamos que les haya gustado.”*  
+> — *Equipo B3 ISO2 – UCLM 2025*
 
