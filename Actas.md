@@ -2,6 +2,8 @@
 
 Fecha: miércoles 15 de octubre, en la clase de las 10:00 
 
+Asistencia: faltó Jose Antonio
+
 Avances: 
 
 
