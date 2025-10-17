@@ -5,7 +5,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 
 <div align="center">
 
-[<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Word" width="70"/>](https://github.com/user-attachments/files/22955025/Supuestos.docx)  
+[<img src="https://cdn-icons-png.flaticon.com/512/732/732222.png" alt="Word" width="70"/>](https://github.com/user-attachments/files/22955025/Supuestos.docx)  
 **Supuestos del Proyecto (.docx)**  
 
 ---
