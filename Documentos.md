@@ -1,22 +1,22 @@
 # 📚 Documentos del Proyecto
 
 A continuación se muestran los documentos principales del proyecto.  
-Haz clic en cada icono para abrir o descargar el archivo correspondiente 👇  
+Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇  
 
 <div align="center">
 
-[![Supuestos](https://cdn-icons-png.flaticon.com/512/3242/3242257.png)](https://github.com/user-attachments/files/22955025/Supuestos.docx)
-**Supuestos del Proyecto**
+[<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Word" width="70"/>](https://github.com/user-attachments/files/22955025/Supuestos.docx)  
+**Supuestos del Proyecto (.docx)**  
 
 ---
 
-[![Planificación](https://cdn-icons-png.flaticon.com/512/4762/4762316.png)](https://github.com/user-attachments/files/22955292/Planificacion.xlsx)
-**Planificación del Proyecto**
+[<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="70"/>](https://github.com/user-attachments/files/22955292/Planificacion.xlsx)  
+**Planificación del Proyecto (.xlsx)**  
 
 ---
 
-[![Calendario de Laboratorio](https://cdn-icons-png.flaticon.com/512/747/747310.png)](https://github.com/user-attachments/files/22957238/CalendarioLaboratorio.pdf)
-**Calendario de Laboratorio**
+[<img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="PDF" width="70"/>](https://github.com/user-attachments/files/22957238/CalendarioLaboratorio.pdf)  
+**Calendario de Laboratorio (.pdf)**  
 
 </div>
 
