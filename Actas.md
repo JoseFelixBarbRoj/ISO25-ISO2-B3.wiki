@@ -23,7 +23,6 @@ Avances:
 > Hemos empezado a crear los supuestos (Jose Felix) y los requisitos (Akil, Rafael y Manuel) 
 
 
-
 PDF: [firstReunion.pdf](https://github.com/user-attachments/files/22922925/firstReunion.pdf)
 
 [Volver al Home](./Home)
