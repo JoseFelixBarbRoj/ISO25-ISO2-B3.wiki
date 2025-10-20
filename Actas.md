@@ -66,12 +66,12 @@ Configuración del proyecto
 
 src/
 ├── server/
-│ ├── interfaz/
-│ ├── control/
+│ ├── presentación/
+│ ├── dominio/
 │ └── persistencia/
 └── client/
-├── interfaz/
-├── control/
+├── presentación/
+├── dominio/
 └── persistencia/
 
 - Los **tests** se incluirán en la **misma rama `feature`** creada por el implementador.  
