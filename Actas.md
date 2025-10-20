@@ -37,9 +37,9 @@ Avances:
 
 
 
-# Acuerdos del Equipo
+Acuerdos del Equipo
 
-## Trabajo en equipo y comunicación
+ Trabajo en equipo y comunicación
 
 - Se fomentará el **compañerismo**: todos los miembros pueden **pedir y ofrecer ayuda** durante el desarrollo del proyecto.  
 - El principal fallo detectado fue la **comunicación**, por lo que se ha acordado mejorarla.  
@@ -51,13 +51,13 @@ Avances:
 
 ---
 
-## Organización del trabajo técnico
+Organización del trabajo técnico
 
 - Se realizarán **4 diagramas por iteración** y se subirán al **repositorio de GitHub**.  
 - El **implementador** creará una **rama `deb`** a partir de `master`.  
 - Desde `deb` se crearán las ramas **`feature-1`**, **`feature-2`**, etc., una por cada iteración, donde se harán los commits.  
 
-### Configuración del proyecto
+Configuración del proyecto
 
 - Solo habrá un archivo `pom.xml` con los siguientes valores:
   - **groupId:** `ISO2`
@@ -78,7 +78,7 @@ src/
 
 ---
 
-## Documentación
+Documentación
 
 - El **secretario** deberá mantener la **Wiki** actualizada y con un formato **profesional**.  
 - Se debe dejar un **resumen de cada iteración** en la Wiki.  
