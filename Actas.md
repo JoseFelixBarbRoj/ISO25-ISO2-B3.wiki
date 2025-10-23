@@ -12,15 +12,17 @@ Avances:
 
   Roles de gestión: 
 
-  * -Analista de requisitos: Jose Felix (Captura de requisitos) 
+  * -Captura de requisitos: Jose Felix (Captura de requisitos) 
 
-  * -Diseñador: Akil( diagramas de clases) y Manuel (diagrama de casos de uso) 
+  * -Analista: y Manuel (diagrama de casos de uso) 
+
+  * -Diseñador: Akil( diagramas de clases)
 
   * -Implementador: Darío y Jose Antonio 
 
   * -Tester: Rafael 
 
-> Hemos empezado a crear los supuestos (Jose Felix) y los requisitos (Akil, Rafael y Manuel) 
+> Hemos empezado a crear los supuestos (Jose Felix) y los requisitos
 
 
 PDF: [firstReunion.pdf](https://github.com/user-attachments/files/22922925/firstReunion.pdf)
