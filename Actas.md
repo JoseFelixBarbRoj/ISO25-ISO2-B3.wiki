@@ -53,13 +53,13 @@ Acuerdos del Equipo
 
 Organización del trabajo técnico
 
-- Se realizarán **4 diagramas por iteración** y se subirán al **repositorio de GitHub**.  
-- El **implementador** creará una **rama `deb`** a partir de `master`.  
-- Desde `deb` se crearán las ramas **`feature-1`**, **`feature-2`**, etc., una por cada iteración, donde se harán los commits.  
+- Se realizarán **4 diagramas de análisis por iteración** y **4 diagramas de diseño por iteración** y se subirá el código al **repositorio de GitHub**.  
+- El **implementador** creará una **rama `develop`** a partir de `master`.  
+- Desde `develop` se crearán las ramas **`feature-1`**, **`feature-2`**, etc., una por cada iteración, donde se harán los commits.  
 
 Configuración del proyecto
 
-- Solo habrá un archivo `pom.xml` con los siguientes valores:
+- Habrá un archivo `pom.xml` (padre) con los siguientes valores:
   - **groupId:** `ISO2`
   - **artifactId:** `labB3`
 - Estructura de carpetas:
