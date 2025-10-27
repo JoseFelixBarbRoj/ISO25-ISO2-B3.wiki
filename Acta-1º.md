@@ -1,4 +1,3 @@
-# Reunión: 1º 
 
 Fecha: miércoles 15 de octubre, en la clase de las 10:00 
 
