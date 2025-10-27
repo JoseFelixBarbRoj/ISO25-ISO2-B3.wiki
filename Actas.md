@@ -25,10 +25,6 @@ Avances:
 > Hemos empezado a crear los supuestos (Jose Felix) y los requisitos
 
 
-PDF: [firstReunion.pdf](https://github.com/user-attachments/files/22922925/firstReunion.pdf)
-
-
-
 # Reunión: 2º 
 
 Fecha: lunes 20 de octubre, a las 9:30 
