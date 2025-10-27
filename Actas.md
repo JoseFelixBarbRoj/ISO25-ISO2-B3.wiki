@@ -1,6 +1,6 @@
-[Acta 1º](./Actas1º)
-[Acta 2º](./Actas2º)
-[Acta 3º](./Actas3º)
+[Acta 1º](./Acta1º)
+[Acta 2º](./Acta2º)
+[Acta 3º](./Acta3º)
  
 
 [Volver al Home](./Home)
