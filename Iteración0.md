@@ -5,20 +5,20 @@ En caso de conflictos en el posterior desarrollo del proyecto, se dará priorida
 
 🔹 **Supuestos generales**
 
-Cada requisito especificado en la especificación de requisitos del sistema se corresponderá con un único caso de uso.
+-Cada requisito especificado en la especificación de requisitos del sistema se corresponderá con un único caso de uso.
 → Mapeo 1:1 de requisitos a casos de uso.
 
-Un caso de uso se realizará en una sola iteración, es decir, se realizará un mapeo 1:1 de casos de uso a iteraciones del PUD.
+-Un caso de uso se realizará en una sola iteración, es decir, se realizará un mapeo 1:1 de casos de uso a iteraciones del PUD.
 → No se pueden solapar casos de uso diferentes en la misma iteración.
 
-No se puede terminar una iteración y empezar otra en el mismo día.
+-No se puede terminar una iteración y empezar otra en el mismo día.
 
-Al tener una arquitectura cliente-servidor, los requisitos (y los casos de uso) se referirán en realidad a grupos funcionales, es decir, un caso de uso involucrará tanto al servidor como al cliente.
+-Al tener una arquitectura cliente-servidor, los requisitos (y los casos de uso) se referirán en realidad a grupos funcionales, es decir, un caso de uso involucrará tanto al servidor como al cliente.
 → No habrá casos de uso específicos para el servidor o para el cliente; ambos componentes se desarrollarán conjuntamente en cada caso de uso (en cada iteración).
 
-Aunque trabajaremos con grupos funcionales, por simplicidad, nos referiremos a cada uno de ellos como caso de uso. Esto es simplemente una cuestión terminológica.
+-Aunque trabajaremos con grupos funcionales, por simplicidad, nos referiremos a cada uno de ellos como caso de uso. Esto es simplemente una cuestión terminológica.
 
-El equipo estará dividido en roles:
+-El equipo estará dividido en roles:
 
 * 1 experto en captura de requisitos
 
@@ -30,26 +30,26 @@ El equipo estará dividido en roles:
 
 * 1 tester
 
-Cada disciplina de ingeniería (RADIP) solo podrá ser realizada por el correspondiente experto.
+-Cada disciplina de ingeniería (RADIP) solo podrá ser realizada por el correspondiente experto.
 
-Al haber dos programadores, la implementación puede ser distribuida entre ambos.
+-Al haber dos programadores, la implementación puede ser distribuida entre ambos.
 El resto de tareas solo las puede realizar una persona (la que tenga conocimiento de la disciplina).
 
-Debido a las restricciones del PUD, no se puede iniciar una disciplina sin haber finalizado la anterior.
+-Debido a las restricciones del PUD, no se puede iniciar una disciplina sin haber finalizado la anterior.
 Ejemplo: no se puede hacer el diseño sin haber terminado el análisis.
 
-Se trabajará 5 días a la semana (lunes a viernes), incluyendo festivos.
+-Se trabajará 5 días a la semana (lunes a viernes), incluyendo festivos.
 
-La jornada laboral será de 8 horas.
+-La jornada laboral será de 8 horas.
 
-Todos los roles perciben el mismo salario: 25 € / hora.
+-Todos los roles perciben el mismo salario: 25 € / hora.
 
-La fecha de inicio del proyecto será el 29 de octubre de 2025.
+-La fecha de inicio del proyecto será el 29 de octubre de 2025.
 
-Fase de Inicio (PUD) → Iteración inicial (it0) de 3 días laborales (8 h/día).
+-Fase de Inicio (PUD) → Iteración inicial (it0) de 3 días laborales (8 h/día).
 Salidas: plan de proyecto y modelo de casos de uso.
 
-Fase de Transición (PUD) → Iteración final (itf) de 1 semana laboral (5 días) (8 h/día).
+-Fase de Transición (PUD) → Iteración final (itf) de 1 semana laboral (5 días) (8 h/día).
 
 🔹 Priorización de los casos de uso
 
