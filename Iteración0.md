@@ -1,9 +1,9 @@
-🧩 Supuestos para la planificación
+🧩 **Supuestos para la planificación**
 
 A continuación, se detallarán los supuestos necesarios para elaborar la planificación del proyecto de desarrollo software siguiendo la metodología Proceso Unificado de Desarrollo (PUD).
 En caso de conflictos en el posterior desarrollo del proyecto, se dará prioridad a estos supuestos, puesto que una modificación en los mismos obligaría a volver a planificar el proyecto de desarrollo por completo.
 
-🔹 Supuestos generales
+🔹 **Supuestos generales**
 
 Cada requisito especificado en la especificación de requisitos del sistema se corresponderá con un único caso de uso.
 → Mapeo 1:1 de requisitos a casos de uso.
@@ -20,15 +20,16 @@ Aunque trabajaremos con grupos funcionales, por simplicidad, nos referiremos a c
 
 El equipo estará dividido en roles:
 
-1 experto en captura de requisitos
+* 1 experto en captura de requisitos
 
-1 analista
+* 1 analista
 
-1 diseñador
+* 1 diseñador
 
-2 programadores
+* 2 programadores
 
-1 tester
+* 1 tester
+
 Cada disciplina de ingeniería (RADIP) solo podrá ser realizada por el correspondiente experto.
 
 Al haber dos programadores, la implementación puede ser distribuida entre ambos.
