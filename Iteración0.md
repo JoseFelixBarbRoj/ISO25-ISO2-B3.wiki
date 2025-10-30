@@ -55,8 +55,8 @@ Salidas: plan de proyecto y modelo de casos de uso.
 
 La prioridad de los casos de uso irá desde 1 (más alta) hasta 4 (más baja).
 
-<html>
-<body>
+
+
 <!--StartFragment--><html><head></head><body>
 Prioridad | Descripción
 -- | --
@@ -66,5 +66,3 @@ Prioridad | Descripción
 4 | Funcionalidades secundarias o de mejora. Se implementan en las últimas iteraciones.
 
 </body></html><!--EndFragment-->
-</body>
-</html>
