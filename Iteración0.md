@@ -73,32 +73,21 @@ Prioridad | Descripción
 📋 **Especificación de requisitos**
 
 RF1: El usuario debe realizar el inicio de sesión único con SSO para acceder al sistema.
+
 RF2: Los estudiantes/docentes pueden buscar y consultar catálogos bibliográficos en general.
+
 RF3: Los estudiantes/docentes pueden buscar y consultar material bibliográfico de las asignaturas matriculadas/impartidas.
+
 RF4: El estudiante/docente puede reservar y renovar préstamos del material bibliográfico ofrecido.
+
 RF5: El estudiante/docente puede acceder a recursos electrónicos si verifica sus derechos.
+
 RF6: El estudiante/docente puede gestionar el historial de préstamos de la biblioteca.
+
 RF7: Los estudiantes/docentes pueden solicitar la adquisición de materiales bibliográficos (genéricos o específicos).
+
 RF8: El estudiante/docente recibe notificaciones sobre vencimiento de préstamos y disponibilidad de reservas.
+
 RF9: El estudiante/docente puede reservar espacios físicos (salas, puestos de estudio).
+
 RF10: El estudiante puede solicitar préstamo de hardware (portátiles, tablets, etc.).
-RF11: Los estudiantes/docentes pueden reunirse en grupos de estudio.
-RF12: Los estudiantes/docentes pueden inscribirse en clubes de lectura (general o especializado).
-RF13: Los docentes/investigadores gestionan la bibliografía recomendada de asignaturas.
-RF14: Los docentes/investigadores gestionan bibliografías y suscripciones para proyectos de investigación.
-RF15: Los docentes/investigadores gestionan los grupos de estudio.
-RF16: Los docentes/investigadores pueden consultar estadísticas de uso de recursos.
-RF17: Los docentes/investigadores acceden a recursos restringidos con cargo a proyectos.
-RF18: Los docentes/investigadores solicitan estudios bibliométricos para convocatorias I+D.
-RF19: El personal bibliotecario puede dar de alta o baja usuarios.
-RF20: El personal bibliotecario puede dar de alta o baja registros bibliográficos.
-RF21: El personal gestiona préstamos y devoluciones de libros.
-RF22: El personal controla reservas y renovaciones.
-RF23: El personal bibliotecario mantiene el inventario y seguimiento del material físico.
-RF24: El personal genera informes de recursos hardware y/o electrónicos.
-RF25: El administrador configura parámetros del sistema (políticas, horarios, etc.).
-RF26: El administrador otorga roles y permisos.
-RF27: El administrador genera auditorías de actividades.
-RF28: El administrador integra el sistema de biblioteca con otros sistemas universitarios.
-RF29: El administrador genera informes de estadísticas globales.
-RF30: El administrador mantiene actualizado el sistema.
