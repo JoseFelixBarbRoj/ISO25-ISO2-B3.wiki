@@ -174,3 +174,5 @@ RF30 | CDU30 | 4 | 1 | 4 | 4 | 6 | 2
 
 **Nota:**
 La arquitectura del sistema está definida por los casos de uso de prioridad 1 (CDU1–CDU4), tal como se establece en los supuestos.
+
+**La versión 1.0** del producto, resultante del primer ciclo PUD, **los 10 primeros casos de uso.**
