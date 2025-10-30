@@ -171,3 +171,6 @@ RF29 | CDU29 | 3 | 2 | 4 | 4 | 6 | 2
 RF30 | CDU30 | 4 | 1 | 4 | 4 | 6 | 2
 
 </body></html><!--EndFragment-->
+
+**Nota:**
+La arquitectura del sistema está definida por los casos de uso de prioridad 1 (CDU1–CDU4), tal como se establece en los supuestos.
