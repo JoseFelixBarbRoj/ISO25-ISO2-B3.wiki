@@ -68,6 +68,8 @@ Prioridad | Descripción
 </body></html><!--EndFragment-->
 
 
+
+
 📋 **Especificación de requisitos**
 
 RF1: El usuario debe realizar el inicio de sesión único con SSO para acceder al sistema.
