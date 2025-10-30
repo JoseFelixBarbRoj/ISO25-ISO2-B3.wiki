@@ -51,7 +51,7 @@ Salidas: plan de proyecto y modelo de casos de uso.
 
 -Fase de Transición (PUD) → Iteración final (itf) de 1 semana laboral (5 días) (8 h/día).
 
-🔹** Priorización de los casos de uso**
+🔹**Priorización de los casos de uso**
 
 La prioridad de los casos de uso irá desde 1 (más alta) hasta 4 (más baja).
 
