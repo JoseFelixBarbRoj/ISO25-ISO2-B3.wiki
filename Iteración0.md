@@ -67,7 +67,8 @@ Prioridad | Descripción
 
 </body></html><!--EndFragment-->
 
-📋 Especificación de requisitos
+
+📋 **Especificación de requisitos**
 
 RF1: El usuario debe realizar el inicio de sesión único con SSO para acceder al sistema.
 RF2: Los estudiantes/docentes pueden buscar y consultar catálogos bibliográficos en general.
