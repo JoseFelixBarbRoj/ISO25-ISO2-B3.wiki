@@ -74,7 +74,7 @@ Prioridad | Descripción
 
 **RF1:** El usuario debe realizar el inicio de sesión único con SSO para acceder al sistema.
 
-**RF2: **Los estudiantes/docentes pueden buscar y consultar catálogos bibliográficos en general.
+**RF2:** Los estudiantes/docentes pueden buscar y consultar catálogos bibliográficos en general.
 
 **RF3:** Los estudiantes/docentes pueden buscar y consultar material bibliográfico de las asignaturas matriculadas/impartidas.
 
@@ -132,3 +132,42 @@ Prioridad | Descripción
 **RF29:** El administrador genera informes de estadísticas globales.
 
 **RF30:** El administrador mantiene actualizado el sistema.
+
+📊 **Horas necesarias por caso de uso y disciplina de ingeniería**
+
+
+<!--StartFragment--><html><head></head><body>
+RF# | CDU# | Prioridad | Requisitos | Análisis | Diseño | Impl. | Pruebas
+-- | -- | -- | -- | -- | -- | -- | --
+RF1 | CDU1 | 1 | 3 | 8 | 6 | 12 | 4
+RF2 | CDU2 | 1 | 2 | 7 | 8 | 10 | 5
+RF3 | CDU3 | 1 | 3 | 7 | 8 | 10 | 5
+RF4 | CDU4 | 1 | 4 | 6 | 7 | 12 | 6
+RF5 | CDU5 | 2 | 2 | 5 | 6 | 10 | 4
+RF6 | CDU6 | 2 | 1 | 5 | 5 | 8 | 3
+RF7 | CDU7 | 2 | 2 | 4 | 5 | 8 | 3
+RF8 | CDU8 | 2 | 3 | 4 | 4 | 6 | 4
+RF9 | CDU9 | 2 | 2 | 4 | 4 | 7 | 3
+RF10 | CDU10 | 2 | 1 | 3 | 4 | 6 | 2
+RF11 | CDU11 | 2 | 2 | 4 | 5 | 7 | 3
+RF12 | CDU12 | 1 | 1 | 3 | 4 | 6 | 2
+RF13 | CDU13 | 3 | 3 | 5 | 6 | 9 | 4
+RF14 | CDU14 | 3 | 3 | 5 | 6 | 9 | 4
+RF15 | CDU15 | 3 | 2 | 4 | 5 | 7 | 3
+RF16 | CDU16 | 3 | 1 | 4 | 5 | 7 | 3
+RF17 | CDU17 | 3 | 2 | 3 | 4 | 6 | 2
+RF18 | CDU18 | 3 | 2 | 3 | 4 | 6 | 2
+RF19 | CDU19 | 2 | 3 | 5 | 6 | 9 | 4
+RF20 | CDU20 | 3 | 2 | 4 | 5 | 8 | 3
+RF21 | CDU21 | 2 | 3 | 5 | 6 | 9 | 4
+RF22 | CDU22 | 2 | 3 | 4 | 5 | 8 | 3
+RF23 | CDU23 | 3 | 2 | 4 | 5 | 8 | 3
+RF24 | CDU24 | 4 | 2 | 3 | 4 | 6 | 2
+RF25 | CDU25 | 2 | 2 | 5 | 5 | 7 | 3
+RF26 | CDU26 | 2 | 1 | 4 | 4 | 6 | 2
+RF27 | CDU27 | 4 | 1 | 4 | 4 | 6 | 2
+RF28 | CDU28 | 4 | 3 | 5 | 5 | 7 | 3
+RF29 | CDU29 | 3 | 2 | 4 | 4 | 6 | 2
+RF30 | CDU30 | 4 | 1 | 4 | 4 | 6 | 2
+
+</body></html><!--EndFragment-->
