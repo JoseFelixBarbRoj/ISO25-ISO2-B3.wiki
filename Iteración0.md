@@ -82,11 +82,11 @@ Prioridad | Descripción
 
 **RF5:** El estudiante/docente puede acceder a recursos electrónicos si verifica sus derechos.
 
-**RF6: **El estudiante/docente puede gestionar el historial de préstamos de la biblioteca.
+**RF6:** El estudiante/docente puede gestionar el historial de préstamos de la biblioteca.
 
 **RF7:** Los estudiantes/docentes pueden solicitar la adquisición de materiales bibliográficos (genéricos o específicos).
 
-**RF8: **El estudiante/docente recibe notificaciones sobre vencimiento de préstamos y disponibilidad de reservas.
+**RF8:** El estudiante/docente recibe notificaciones sobre vencimiento de préstamos y disponibilidad de reservas.
 
 **RF9:** El estudiante/docente puede reservar espacios físicos (salas, puestos de estudio).
 
@@ -114,7 +114,7 @@ Prioridad | Descripción
 
 **RF21:** El personal gestiona préstamos y devoluciones de libros.
 
-**RF22: **El personal controla reservas y renovaciones.
+**RF22:** El personal controla reservas y renovaciones.
 
 **RF23:** El personal bibliotecario mantiene el inventario y seguimiento del material físico.
 
