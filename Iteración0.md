@@ -255,6 +255,6 @@ Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días)
 | Concepto       | Valor  |
 |----------------|--------|
 | **Horas**      | 645    |
-| **Coste (€)**  | 16,125 |
+| **Coste (€)**  | 16125 |
 | **Agenda (días)** | 41 |
 
