@@ -250,7 +250,7 @@ Agenda | 2 |   |   |   |   |   | 2
 
 </body></html><!--EndFragment-->
 
-Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días) necesarios para el **primer ciclo PUD (que incliuye los 10 mprimeros casos de uso)** es:
+Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días) necesarios para el **primer ciclo PUD (que incluye los 10 primeros casos de uso), **incluyendo** las fases de **inicio y transición** es:
 
 | Concepto       | Valor  |
 |----------------|--------|
@@ -258,3 +258,15 @@ Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días)
 | **Coste (€)**  | 16125 |
 | **Agenda (días)** | 41 |
 
+
+🗓️ **Calendario del primer ciclo**
+
+# 🗓️ Octubre 2025
+
+| Do. | Lu. | Ma. | Mi. | Ju. | Vi. | Sá. |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|     |     | 1   |     | 2   | 3   | 4   |
+| 5   | 6   | 7   | 8   | 9   | 10  | 11  |
+| 12  | 13  | 14  | 15  | 16  | 17  | 18  |
+| 19  | 20  | 21  | 22  | 23  | 24  | 25  |
+| 26  | 27  | 28  | 29<br>**Inicio** | 30<br>**Inicio** | 31<br>**Inicio** |     |
