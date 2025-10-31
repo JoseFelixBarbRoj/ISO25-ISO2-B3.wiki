@@ -249,3 +249,12 @@ Total Coste | 400 |   |   |   |   |   | 400
 Agenda | 2 |   |   |   |   |   | 2
 
 </body></html><!--EndFragment-->
+
+Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días) necesarios para el **primer ciclo PUD (que incliuye los 10 mprimeros casos de uso)** es:
+
+| Concepto       | Valor  |
+|----------------|--------|
+| **Horas**      | 645    |
+| **Coste (€)**  | 16,125 |
+| **Agenda (días)** | 41 |
+
