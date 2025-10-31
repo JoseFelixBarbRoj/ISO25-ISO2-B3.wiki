@@ -261,12 +261,11 @@ Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días)
 
 🗓️ **Calendario del primer ciclo**
 
-<img width="721" height="328" alt="octubre" src="https://github.com/user-attachments/assets/66211747-da73-41cd-b5c1-cd93db3d4efa" />
+<img width="1200" height="730" alt="octubre" src="https://github.com/user-attachments/assets/d5224af8-d7c2-4e3a-9769-757a54c46dcc" />
 
-<img width="776" height="550" alt="noviembre" src="https://github.com/user-attachments/assets/360c00c6-32d5-47f9-a5a3-a25860c2bb06" />
+<img width="1182" height="715" alt="noviembre" src="https://github.com/user-attachments/assets/ac964f7f-c95b-4424-805c-873fe6b65cc5" />
 
-<img width="791" height="496" alt="Diciembre" src="https://github.com/user-attachments/assets/42c8b01a-d678-4881-805b-460c51ee4219" />
-
+<img width="1183" height="727" alt="Diciembre" src="https://github.com/user-attachments/assets/009621c4-3f28-4744-932b-f9ca22b5819d" />
 
 
 
