@@ -263,3 +263,14 @@ Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días)
 
 <img width="721" height="328" alt="octubre" src="https://github.com/user-attachments/assets/66211747-da73-41cd-b5c1-cd93db3d4efa" />
 
+<img width="776" height="550" alt="noviembre" src="https://github.com/user-attachments/assets/360c00c6-32d5-47f9-a5a3-a25860c2bb06" />
+
+<img width="791" height="496" alt="Diciembre" src="https://github.com/user-attachments/assets/42c8b01a-d678-4881-805b-460c51ee4219" />
+
+
+
+
+
+
+
+
