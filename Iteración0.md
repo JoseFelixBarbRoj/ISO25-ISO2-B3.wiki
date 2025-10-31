@@ -176,3 +176,22 @@ RF30 | CDU30 | 4 | 1 | 4 | 4 | 6 | 2
 La arquitectura del sistema está definida por los casos de uso de prioridad 1 (CDU1–CDU4), tal como se establece en los supuestos.
 
 **La versión 1.0** del producto, resultante del primer ciclo PUD, **deberá incluir los 10 primeros casos de uso.**
+
+
+📊 **Planificación de iteraciones**
+
+<!--StartFragment--><html><head></head><body>
+Personas | It1 - Elaboración - CD1 |   |   |   |   | It2 - Elaboración - CD2 |   |   |   |   | It3 - Elaboración - CD3 |   |   |   |   | Totales |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste
+Experto para la captura de requisitos | 3 |   |   |   |   | 2 |   |   |   |   | 3 |   |   |   |   | 8 | 200
+Analista |   | 8 |   |   |   |   | 7 |   |   |   |   | 7 |   |   |   | 22 | 550
+Diseñador |   |   | 6 |   |   |   |   | 8 |   |   |   |   | 8 |   |   | 22 | 550
+Programador 1 |   |   |   | 6 |   |   |   |   | 5 |   |   |   |   | 5 |   | 16 | 400
+Programador 2 |   |   |   | 6 |   |   |   |   | 5 |   |   |   |   | 5 |   | 16 | 400
+Tester |   |   |   |   | 4 |   |   |   |   | 5 |   |   |   |   | 5 | 14 | 350
+Total horas | 33 |   |   |   |   | 32 |   |   |   |   | 33 |   |   |   |   | 98 |  
+Total Coste | 825 |   |   |   |   | 800 |   |   |   |   | 825 |   |   |   |   |   | 2450
+Agenda | 4 |   |   |   |   | 4 |   |   |   |   | 4 |   |   |   |   |   | 12
+
+</body></html><!--EndFragment-->
