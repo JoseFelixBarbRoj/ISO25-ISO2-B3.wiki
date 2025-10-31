@@ -267,6 +267,15 @@ Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días)
 
 <img width="1183" height="727" alt="Diciembre" src="https://github.com/user-attachments/assets/009621c4-3f28-4744-932b-f9ca22b5819d" />
 
+**Leyenda:** 
+
+-**Color Verde:** Fase de inicio 
+
+-**Color Amarillo:** Fase de Elaboración 
+
+-**Color Azul:** Fase de Construcción 
+
+-**Color Naranja:** Fase de Transición 
 
 
 
