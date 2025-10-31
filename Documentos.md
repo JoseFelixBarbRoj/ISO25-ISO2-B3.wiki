@@ -20,7 +20,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 
 ---
 
-[planificacion_iteraciones.xlsx alt="Excel"](https://github.com/user-attachments/files/23265904/planificacion_iteraciones.xlsx)
+[<planificacion_iteraciones.xlsx alt ="Excel"/>](https://github.com/user-attachments/files/23265904/planificacion_iteraciones.xlsx)
 
 
 ---
