@@ -269,4 +269,5 @@ Por tanto, el esfuerzo en horas, así como el coste en euros y la agenda (días)
 | 5   | 6   | 7   | 8   | 9   | 10  | 11  |
 | 12  | 13  | 14  | 15  | 16  | 17  | 18  |
 | 19  | 20  | 21  | 22  | 23  | 24  | 25  |
-| 26  | 27  | 28  | 29<br>**Inicio** | 30<br>**Inicio** | 31<br>**Inicio** |     |
+| 26  | 27  | 28  | <div style="background-color:#a3f7a3; border-radius:4px; padding:4px;">29<br><b>Inicio</b></div> | <div style="background-color:#a3f7a3; border-radius:4px; padding:4px;">30<br><b>Inicio</b></div> | <div style="background-color:#a3f7a3; border-radius:4px; padding:4px;">31<br><b>Inicio</b></div> |     |
+
