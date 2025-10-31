@@ -195,3 +195,57 @@ Total Coste | 825 |   |   |   |   | 800 |   |   |   |   | 825 |   |   
 Agenda | 4 |   |   |   |   | 4 |   |   |   |   | 4 |   |   |   |   |   | 12
 
 </body></html><!--EndFragment-->
+
+
+
+<!--StartFragment--><html><head></head><body>
+Personas | It4 - Elaboración - CD4 |   |   |   |   | It5 - Construcción - CD5 |   |   |   |   | It6 - Construcción - CD6 |   |   |   |   | Totales |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste
+Experto para la captura de requisitos | 4 |   |   |   |   | 2 |   |   |   |   | 1 |   |   |   |   | 7 | 175
+Analista |   | 6 |   |   |   |   | 5 |   |   |   |   | 5 |   |   |   | 16 | 400
+Diseñador |   |   | 7 |   |   |   |   | 6 |   |   |   |   | 5 |   |   | 18 | 450
+Programador 1 |   |   |   | 6 |   |   |   |   | 5 |   |   |   |   | 4 |   | 15 | 375
+Programador 2 |   |   |   | 6 |   |   |   |   | 5 |   |   |   |   | 4 |   | 15 | 375
+Tester |   |   |   |   | 6 |   |   |   |   | 4 |   |   |   |   | 3 | 13 | 325
+Total horas | 35 |   |   |   |   | 27 |   |   |   |   | 22 |   |   |   |   | 84 |  
+Total Coste | 875 |   |   |   |   | 675 |   |   |   |   | 550 |   |   |   |   |   | 2100
+Agenda | 4 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   |   | 10
+
+</body></html><!--EndFragment-->
+
+
+
+<!--StartFragment--><html><head></head><body>
+Personas | It7 - Construcción - CD7 |   |   |   |   | It8 - Construcción - CD8 |   |   |   |   | It9 - Construcción - CD9 |   |   |   |   | Totales |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste
+Experto para la captura de requisitos | 2 |   |   |   |   | 3 |   |   |   |   | 2 |   |   |   |   | 7 | 175
+Analista |   | 4 |   |   |   |   | 4 |   |   |   |   | 4 |   |   |   | 12 | 300
+Diseñador |   |   | 5 |   |   |   |   | 4 |   |   |   |   | 4 |   |   | 13 | 325
+Programador 1 |   |   |   | 4 |   |   |   |   | 3 |   |   |   |   | 4 |   | 11 | 275
+Programador 2 |   |   |   | 4 |   |   |   |   | 3 |   |   |   |   | 3 |   | 10 | 250
+Tester |   |   |   |   | 3 |   |   |   |   | 4 |   |   |   |   | 3 | 10 | 250
+Total horas | 22 |   |   |   |   | 21 |   |   |   |   | 20 |   |   |   |   | 63 |  
+Total Coste | 550 |   |   |   |   | 525 |   |   |   |   | 500 |   |   |   |   |   | 1575
+Agenda | 3 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   |   | 9
+
+</body></html><!--EndFragment-->
+
+
+
+<!--StartFragment--><html><head></head><body>
+Personas | It10 - Construcción - CD10 |   |   |   |   | Totales |  
+-- | -- | -- | -- | -- | -- | -- | --
+  | R | A | D | I | P | Horas | Coste
+Experto para la captura de requisitos | 1 |   |   |   |   | 1 | 25
+Analista |   | 3 |   |   |   | 3 | 75
+Diseñador |   |   | 4 |   |   | 4 | 100
+Programador 1 |   |   |   | 3 |   | 3 | 75
+Programador 2 |   |   |   | 3 |   | 3 | 75
+Tester |   |   |   |   | 2 | 2 | 50
+Total horas | 16 |   |   |   |   | 16 |  
+Total Coste | 400 |   |   |   |   |   | 400
+Agenda | 2 |   |   |   |   |   | 2
+
+</body></html><!--EndFragment-->
