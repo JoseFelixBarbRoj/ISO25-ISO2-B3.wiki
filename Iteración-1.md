@@ -6,7 +6,7 @@ En la primera iteración se implementará por completo el siguiente requisito fu
 
 Este requisito se corresponde con el caso de uso CDU1 tal y como se planificó y especificó en la fase de inicio (iteración 0).
 
-## **🔍2. Diagramas de análisis**
+## **👤2. Diagramas de análisis**
 
 A continuación, se mostrarán los diagramas de análisis estático/dinámico del cliente/servidor correspondiente al requisito funcional de la iteración 1:
 
