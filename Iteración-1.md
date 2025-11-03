@@ -28,10 +28,10 @@ Objetivo: Representar cómo los componentes del cliente colaboran para permitir 
 -Diagrama dinámico servidor.
 Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la autenticación SSO recibida desde el cliente y gestionar la sesión del usuario. 
 
-<img width="610" height="157" alt="RF1_DS" src="https://github.com/user-attachments/assets/45480ccf-b005-4031-a386-0c0ba11c989d" />
-
-[Proyecto_DCU_RF1.zip](https://github.com/user-attachments/files/23301408/Proyecto_DCU_RF1.zip)
- 
+<img width="610" height="157" alt="RF1_DS" src="https://github.com/user-attachments/assets/45480ccf-b005-4031-a386-0c0ba11c989d" /> 
 
 -Proyecto .vpp:
+
+<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" />
+[Proyecto_DCU_RF1.zip](https://github.com/user-attachments/files/23301408/Proyecto_DCU_RF1.zip)
 
