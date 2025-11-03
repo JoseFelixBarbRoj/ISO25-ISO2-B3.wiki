@@ -15,24 +15,20 @@ Objetivo: Representar cómo los usuarios (estudiantes/docentes) acceden al siste
 
 <img width="505" height="318" alt="RF1_EC" src="https://github.com/user-attachments/assets/6e259875-58de-4591-9105-22a980a0c097" />
 
-
 -Diagrama estático servidor.
 Objetivo: Mostrar cómo el sistema servidor valida la sesión con SSO.
 
 <img width="600" height="318" alt="RF1_ES" src="https://github.com/user-attachments/assets/7edc925b-980b-4155-b413-5ef77040076f" />
-
 
 -Diagrama dinámico cliente. 
 Objetivo: Representar cómo los componentes del cliente colaboran para permitir que el usuario realice el inicio de sesión único (SSO) y envíe la información al servidor. 
 
 <img width="649" height="206" alt="RF1_DC" src="https://github.com/user-attachments/assets/2f443080-52bb-4d6f-96a4-a7bd0e060c3c" />
 
-
 -Diagrama dinámico servidor.
 Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la autenticación SSO recibida desde el cliente y gestionar la sesión del usuario. 
 
 <img width="610" height="157" alt="RF1_DS" src="https://github.com/user-attachments/assets/45480ccf-b005-4031-a386-0c0ba11c989d" />
-
 
 -Proyecto .vpp:
 
