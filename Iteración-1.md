@@ -8,7 +8,7 @@ Este requisito se corresponde con el caso de uso CDU1 tal y como se planificó y
 
 ## **🧩2. Diagramas de análisis**
 
-A continuación, se mostrarán los diagramas de casos de uso y análisis del cliente/servidor correspondiente al requisito funcional de la iteración 1:
+A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 1:
 
 -Diagrama casos de uso del cliente.
 Objetivo: Representar cómo los usuarios (estudiantes/docentes) acceden al sistema mediante SSO desde el cliente.
@@ -20,12 +20,12 @@ Objetivo: Mostrar cómo el sistema servidor valida la sesión con SSO.
 
 <img width="600" height="318" alt="RF1_ES" src="https://github.com/user-attachments/assets/7edc925b-980b-4155-b413-5ef77040076f" />
 
--Diagrama de análisis del cliente. 
+-Diagrama de clases de análisis del cliente. 
 Objetivo: Representar cómo los componentes del cliente colaboran para permitir que el usuario realice el inicio de sesión único (SSO) y envíe la información al servidor. 
 
 <img width="649" height="206" alt="RF1_DC" src="https://github.com/user-attachments/assets/2f443080-52bb-4d6f-96a4-a7bd0e060c3c" />
 
--Diagrama de análisis del servidor.
+-Diagrama de clases de análisis del servidor.
 Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la autenticación SSO recibida desde el cliente y gestionar la sesión del usuario. 
 
 <img width="610" height="157" alt="RF1_DS" src="https://github.com/user-attachments/assets/45480ccf-b005-4031-a386-0c0ba11c989d" /> 
