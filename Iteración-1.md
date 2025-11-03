@@ -1,4 +1,4 @@
-# **📋1. Especificación de requisitos**
+## **📋1. Especificación de requisitos**
 
 En la primera iteración se implementará por completo el siguiente requisito funcional de los identificados en la fase de inicio:
 
