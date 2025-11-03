@@ -21,3 +21,6 @@ Objetivo: Representar cómo los componentes del cliente colaboran para permitir 
 
 >Diagrama dinámico servidor.
 Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la autenticación SSO recibida desde el cliente y gestionar la sesión del usuario. 
+
+>Proyecto .vpp:
+
