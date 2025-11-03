@@ -30,5 +30,8 @@ Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la a
 
 <img width="610" height="157" alt="RF1_DS" src="https://github.com/user-attachments/assets/45480ccf-b005-4031-a386-0c0ba11c989d" />
 
+[Proyecto_DCU_RF1.zip](https://github.com/user-attachments/files/23301408/Proyecto_DCU_RF1.zip)
+es/22955025/Supuestos.docx) 
+
 -Proyecto .vpp:
 
