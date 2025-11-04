@@ -13,10 +13,7 @@ En caso de conflictos en el posterior desarrollo del proyecto, se dará priorida
 
 -No se puede terminar una iteración y empezar otra en el mismo día.
 
--Al tener una arquitectura cliente-servidor, los requisitos (y los casos de uso) se referirán en realidad a grupos funcionales, es decir, un caso de uso involucrará tanto al servidor como al cliente.
 → No habrá casos de uso específicos para el servidor o para el cliente; ambos componentes se desarrollarán conjuntamente en cada caso de uso (en cada iteración).
-
--Aunque trabajaremos con grupos funcionales, por simplicidad, nos referiremos a cada uno de ellos como caso de uso. Esto es simplemente una cuestión terminológica.
 
 -El equipo estará dividido en roles:
 
@@ -63,7 +60,7 @@ Prioridad | Descripción
 1 | Parte de la arquitectura del sistema. Se desarrollan en la fase de elaboración.
 2 | Funcionalidades básicas del sistema. Se implementan en las primeras iteraciones de la fase de construcción.
 3 | Funcionalidades complementarias. Se desarrollan en las iteraciones intermedias de la construcción.
-4 | Funcionalidades secundarias o de mejora. Se implementan en las últimas iteraciones.
+4 | Funcionalidades secundarias o de mejora. Se implementan en las últimas iteraciones de la fase de construcción.
 
 </body></html><!--EndFragment-->
 
