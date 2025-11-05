@@ -35,3 +35,32 @@ Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la a
 <img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" />
 
 [Proyecto_DCU_RF1.zip](https://github.com/user-attachments/files/23301509/Proyecto_DCU_RF1.zip)
+
+## 🎨 3. Diagramas de diseño
+
+A continuación, se mostrarán los diagramas de clases y de secuencia del cliente y servidor correspondientes al requisito funcional de la iteración 1:
+
+-Diagrama de clases del cliente.  
+Objetivo: Representar las clases concretas del cliente.
+
+<img width="688" height="236" alt="it1ClaseCliente" src="https://github.com/user-attachments/assets/491fdb9e-0935-4830-ae4a-98a410deb62a" />
+
+-Diagrama de clases del servidor.  
+Objetivo: Mostrar las clases concretas del servidor.
+
+<img width="807" height="196" alt="it1ClaseServidor" src="https://github.com/user-attachments/assets/b789443c-9b60-460f-909a-3714c7150151" />
+
+-Diagrama de secuencia del cliente.  
+Objetivo: Representar la secuencia de acciones concretas del cliente.
+
+<img width="672" height="227" alt="it1SecuenciaCliente" src="https://github.com/user-attachments/assets/05f09836-6607-4b8e-b2f7-53cd201d0325" />
+
+-Diagrama de secuencia del servidor.  
+Objetivo: Mostrar la secuencia de acciones concretas del servidor.
+
+<img width="750" height="230" alt="it1SecuenciaServidor" src="https://github.com/user-attachments/assets/ed67d82a-5e5d-41fc-a44c-0f680d52b5a8" />
+
+-Proyecto .vpp:
+
+<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" />
+[Diagramas_diseño_it1.zip](https://github.com/user-attachments/files/23372550/Diagramas_diseno_it1.zip)
