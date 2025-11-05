@@ -60,7 +60,7 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 <img width="750" height="230" alt="it1SecuenciaServidor" src="https://github.com/user-attachments/assets/ed67d82a-5e5d-41fc-a44c-0f680d52b5a8" />
 
--Proyecto .vpp:
+-Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
 <img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" />
 
