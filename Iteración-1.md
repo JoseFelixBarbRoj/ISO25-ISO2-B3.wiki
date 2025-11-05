@@ -63,4 +63,6 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 -Proyecto .vpp:
 
 <img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" />
-[Diagramas_diseño_it1.zip](https://github.com/user-attachments/files/23372550/Diagramas_diseno_it1.zip)
+
+[Diagramas_design_it1.zip](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
+
