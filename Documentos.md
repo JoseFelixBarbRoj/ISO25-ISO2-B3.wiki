@@ -21,7 +21,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 ---
 
 [<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="70"/>]
-[planificacion_iteraciones.xlsx](https://github.com/user-attachments/files/23390147/planificacion_iteraciones.xlsx)
+(https://github.com/user-attachments/files/23390147/planificacion_iteraciones.xlsx)
 
 **Planificación de iteraciones (.xlsx)**
 
