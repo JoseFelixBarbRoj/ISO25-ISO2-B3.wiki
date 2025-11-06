@@ -6,13 +6,14 @@
 
 ## Avances
 
-- La **iteración 1** se encuentra prácticamente finalizada, con la mayoría de tareas completadas.  
+- La **iteración 1** se encuentrafinalizada.
 - Se han **solucionado los problemas detectados por el diseñador y el analista** en la Wiki, mejorando su estructura y navegación.  
-- En la implementación, se han corregido incidencias relacionadas con la **carpeta `test`**, resolviéndolas mediante la configuración de **Quickstart en Maven**.  
+- En la implementación, se han corregido incidencias relacionadas con la **carpeta `test`**, resolviéndolas mediante la configuración de ** Arquetipo Quickstart en Maven**.  
 - Se ha revisado y reforzado la **convención de nombres en los commits**, asegurando que reflejen claramente la naturaleza del cambio (`added`, `updated`, `fixed`, etc.).  
-- Se ha detectado que algunos commits realizados por el implementador **Dario López** no cumplían con estas normas; se ha acordado corregir la nomenclatura para reflejar adecuadamente los cambios realizados.
+- Se ha detectado que algunos commits realizados por el implementador **Darío López** no cumplían con estas normas; se ha acordado corregir la nomenclatura para reflejar adecuadamente los cambios realizados.
+-Se han identificado 3 características de calidad que deberían ser tenidas en cuenta: **Seguridad** (especialmente subcaracterísticas de autenticidad, confiadencialidad, responsabilidad, integridad y no repudio), **Fiabilidad** (subcaracterísticas de tolerancia fallos, capacidad de recuperación, madurez y disponibilidad)
 
 ## Feedback
 
-El analista no encontró dificultades durante la iteracion 1, el experto en captura de requisitos expone que dirigir a todos fue bastante complicado pero se ha conseguido y espera más facildad de ahora en adelante. Otros integrantes encontraron pequeñas dificultades en la Wiki.
-Ademas de que con la primera itercion completada tenemos un punto de referencaid para futuras iteraciones
+El analista no encontró dificultades durante la iteración 1, el experto en captura de requisitos expone que dirigir a todos fue bastante complicado pero se ha conseguido y espera más facilidad de ahora en adelante. Otros integrantes encontraron pequeñas dificultades en la Wiki.
+Además de que con la primera iteración completada tenemos un punto de referencias para futuras iteraciones
