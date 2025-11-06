@@ -72,6 +72,7 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 A continuación se explica como los implementadores han desarrollado la iteracion 1
 
 Se a creado un proyecto maven, con el comando 
+
 [mvn archetype:generate -DarchetypeArtifactId="maven-archetype-quickstart" -DarchetypeGroupId="org.apache.maven.archetypes" -DarchetypeVersion="1.4" -DgroupId="iso2" -DartifactId="lab_b3"]
 Esto genera el proyecto con el pom padre es el que maneja las dependencias del Junit.
 
