@@ -97,3 +97,17 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 | **Agenda**                        | 3 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   | 9 |   |
 
 
+| Personas                          | It10 - Construcción - CD10 |   |   |   |   | It11 - Construcción - CD11 |   |   |   |   | It12 - Construcción - CD12 |   |   |   |   | Totales |   |
+|----------------------------------|--------------------------|---|---|---|---|--------------------------|---|---|---|---|--------------------------|---|---|---|---|--------|---|
+|                                  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste |
+| Experto para la captura de requisitos | 2 |   |   |   |   | 3 |   |   |   |   | 2 |   |   |   |   | 7 | 175 |
+| Analista                          |   | 4 |   |   |   |   | 5 |   |   |   |   | 4 |   |   |   | 13 | 325 |
+| Diseñador                         |   |   | 5 |   |   |   |   | 7 |   |   |   |   | 5 |   |   | 17 | 425 |
+| Programador 1                     |   |   |   | 4 |   |   |   |   | 5 |   |   |   |   | 4 |   | 13 | 325 |
+| Programador 2                     |   |   |   | 4 |   |   |   |   | 4 |   |   |   |   | 4 |   | 12 | 300 |
+| Tester                            |   |   |   |   | 3 |   |   |   |   | 4 |   |   |   |   | 3 | 10 | 250 |
+| **Total horas**                   | 22 |   |   |   |   | 28 |   |   |   |   | 22 |   |   |   |   | 72 |   |
+| **Total coste**                   | 550 |   |   |   |   | 700 |   |   |   |   | 550 |   |   |   |   | 1800 |   |
+| **Agenda**                        | 3 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   | 9 |   |
+
+
