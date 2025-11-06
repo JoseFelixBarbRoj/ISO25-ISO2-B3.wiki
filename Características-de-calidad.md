@@ -52,3 +52,16 @@ Pruebas con usuarios: tareas clave en < 1 minuto, cuestionario de satisfacción 
 ---
 
 Para la gestión de calidad hemos supuesto que la consideración de las anteriores características de la calidad tendrá un efecto equivalente al aumento en un 25% del esfuerzo de todas las disciplinas en todas las iteraciones, a continuación, está el resultado de este aumento en las iteraciones:
+
+| Personas                          | It1 - Elaboración - CD1 |   |   |   |   | It2 - Elaboración - CD2 |   |   |   |   | It3 - Elaboración - CD3 |   |   |   |   | Totales |   |
+|----------------------------------|-----------------------|---|---|---|---|------------------------|---|---|---|---|------------------------|---|---|---|---|--------|---|
+|                                  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste |
+| Experto para la captura de requisitos | 4 |   |   |   |   | 3 |   |   |   |   | 4 |   |   |   |   | 11 | 275 |
+| Analista                          |   | 10 |   |   |   |   | 9 |   |   |   |   | 9 |   |   |   | 28 | 700 |
+| Diseñador                         |   |   | 8 |   |   |   |   | 10 |   |   |   |   | 10 |   |   | 28 | 700 |
+| Programador 1                     |   |   |   | 8 |   |   |   |   | 7 |   |   |   |   | 7 |   | 22 | 550 |
+| Programador 2                     |   |   |   | 8 |   |   |   |   | 7 |   |   |   |   | 7 |   | 22 | 550 |
+| Tester                            |   |   |   |   | 5 |   |   |   |   | 7 |   |   |   |   | 7 | 19 | 475 |
+| **Total horas**                   | 43 |   |   |   |   | 43 |   |   |   |   | 44 |   |   |   |   | 130 |   |
+| **Total coste**                   | 1075 |   |   |   |   | 1075 |   |   |   |   | 1100 |   |   |   |   | 3250 |   |
+| **Agenda**                        | 5 |   |   |   |   | 5 |   |   |   |   | 5 |   |   |   |   | 15 |   |
