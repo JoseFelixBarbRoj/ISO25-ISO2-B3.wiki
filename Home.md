@@ -1,6 +1,6 @@
 # 🏫 Universidad de Castilla-La Mancha
 
-![Logo UCLM](<img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/44d902e7-f709-4ad5-b4cf-4e777c0cd632" />)
+<img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/44d902e7-f709-4ad5-b4cf-4e777c0cd632" />
 
 
 ---
