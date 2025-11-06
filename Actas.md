@@ -1,4 +1,3 @@
-# Reuniones del Proyecto
 
 A continuación se muestran las **actas de las reuniones** realizadas por el equipo.  
 Haz clic en el icono correspondiente para abrir o descargar cada documento   
