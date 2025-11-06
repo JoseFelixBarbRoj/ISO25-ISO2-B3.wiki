@@ -167,3 +167,17 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 | **Agenda**                        | 3 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   | 9 |   |
 
 
+| Personas                          | It25 - Construcción - CDU23 |   |   |   |   | It26 - Construcción - CDU29 |   |   |   |   | It27 - Construcción - CDU24 |   |   |   |   | Totales |   |
+|----------------------------------|--------------------------|---|---|---|---|--------------------------|---|---|---|---|--------------------------|---|---|---|---|--------|---|
+|                                  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste |
+| Experto para la captura de requisitos | 3 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   | 9 | 225 |
+| Analista                          |   | 5 |   |   |   |   | 5 |   |   |   |   | 4 |   |   |   | 14 | 350 |
+| Diseñador                         |   |   | 7 |   |   |   |   | 5 |   |   |   |   | 5 |   |   | 17 | 425 |
+| Programador 1                     |   |   |   | 5 |   |   |   |   | 4 |   |   |   |   | 4 |   | 13 | 325 |
+| Programador 2                     |   |   |   | 5 |   |   |   |   | 4 |   |   |   |   | 4 |   | 13 | 325 |
+| Tester                            |   |   |   |   | 4 |   |   |   | 3 |   |   |   |   | 3 |   | 10 | 250 |
+| **Total horas**                   | 29 |   |   |   |   | 24 |   |   |   |   | 23 |   |   |   |   | 76 |   |
+| **Total coste**                   | 725 |   |   |   |   | 600 |   |   |   |   | 575 |   |   |   |   | 1900 |   |
+| **Agenda**                        | 3 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   | 9 |   |
+
+
