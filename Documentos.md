@@ -12,15 +12,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 
 [<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="70"/>](https://github.com/user-attachments/files/22955292/Planificacion.xlsx)  
 **Planificación del Proyecto (.xlsx)**  
-
----
-
-
-[<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23389722/deadlines_iteraciones.xlsx)
-
-**Planificación de iteraciones (.xlsx)**  
-
-
+  
 ---
 
 [<img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="PDF" width="70"/>](https://github.com/user-attachments/files/22957238/CalendarioLaboratorio.pdf)  
