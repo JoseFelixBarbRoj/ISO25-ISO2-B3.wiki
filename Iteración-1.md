@@ -34,7 +34,8 @@ Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la a
 
 -Proyecto .vpp:
 
-<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" />
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23301509/Proyecto_DCU_RF1.zip)
+Diagramas_design_it1.zip
 
 [Proyecto_DCU_RF1.zip](https://github.com/user-attachments/files/23301509/Proyecto_DCU_RF1.zip)
 
@@ -69,7 +70,7 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 [Diagramas_design_it1.zip](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
 
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
-
+Diagramas_design_it1.zip
 
 ## 💼 4. Implementación
 
