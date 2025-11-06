@@ -4,7 +4,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada documento
 
 <div align="center">
 
-[<img src="https://img.freepik.com/vector-premium/gente-negocios-teniendo-reunion-medio-cuerpo-minimalista-linea-vectorial-plana-dibujo-dibujado_674398-3342.jpg" alt="Reunión 1" width="150"/>](https://github.com/user-attachments/files/XXXXX/Acta_Reunion_1.pdf)  
+[<img src="https://img.freepik.com/vector-premium/gente-negocios-teniendo-reunion-medio-cuerpo-minimalista-linea-vectorial-plana-dibujo-dibujado_674398-3342.jpg" alt="Reunión 1" width="150"/>](/Acta 1º)  
 **Acta Reunión 1º (.pdf)**  
 
 ---
