@@ -15,7 +15,7 @@ Objetivo: Representar cómo los usuarios (estudiantes/docentes) acceden al siste
 
 <img width="505" height="318" alt="RF1_EC" src="https://github.com/user-attachments/assets/6e259875-58de-4591-9105-22a980a0c097" />
 
-[<img src="https://media.licdn.com/dms/image/v2/C510BAQFGjkYhPJ9ZKg/company-logo_200_200/company-logo_200_200/0/1631357125051?e=2147483647&v=beta&t=rLQZ3zhjwvTxv69lvkdFqvn7QdqsukRXPK3eCZhigHc" alt="Excel" width="70"/>](https://github.com/user-attachments/assets/6e259875-58de-4591-9105-22a980a0c097) 
+ 
 
 -Diagrama casos de uso del servidor.
 Objetivo: Mostrar cómo el sistema servidor valida la sesión con SSO.
