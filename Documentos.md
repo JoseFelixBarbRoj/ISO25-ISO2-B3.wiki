@@ -20,7 +20,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 
 ---
 
-[<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23389548/planificacion_iteraciones.xlsx)
+[<img src="https://cdn-icons-png.flaticon.com/512/732/732220.png" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23389722/deadlines_iteraciones.xlsx)
 
 **Planificación de iteraciones (.xlsx)**
 
