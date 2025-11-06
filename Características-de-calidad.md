@@ -68,3 +68,4 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 | **Total coste**                   | 1075 |   |   |   |   | 1075 |   |   |   |   | 1100 |   |   |   |   | 3250 |   |
 | **Agenda**                        | 5 |   |   |   |   | 5 |   |   |   |   | 5 |   |   |   |   | 15 |   |
 
+
