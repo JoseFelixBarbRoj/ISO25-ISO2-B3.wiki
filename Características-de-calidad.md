@@ -57,6 +57,7 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 
 
 
+<!--StartFragment--><html><head></head><body>
 
 
 Personas | It1 - Elaboración - CD1 | It2  - Elaboración -   CD2 | It3  - Elaboración -   CD3 | Totales
@@ -80,5 +81,6 @@ Total horas | 43 | 43 | 44 | 130
 Total Coste | 1075 | 1075 | 1100 | 3250
 Agenda | 5 | 5 | 5 | 15
 
+</body></html><!--EndFragment-->
 
 
