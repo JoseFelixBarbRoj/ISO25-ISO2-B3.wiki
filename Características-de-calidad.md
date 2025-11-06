@@ -69,3 +69,17 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 | **Agenda**                        | 5 |   |   |   |   | 5 |   |   |   |   | 5 |   |   |   |   | 15 |   |
 
 
+| Personas                          | It4 - Elaboración - CD4 |   |   |   |   | It5 - Construcción - CD5 |   |   |   |   | It6 - Construcción - CD6 |   |   |   |   | Totales |   |
+|----------------------------------|-----------------------|---|---|---|---|------------------------|---|---|---|---|------------------------|---|---|---|---|--------|---|
+|                                  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste |
+| Experto para la captura de requisitos | 5 |   |   |   |   | 3 |   |   |   |   | 2 |   |   |   |   | 10 | 250 |
+| Analista                          |   | 8 |   |   |   |   | 7 |   |   |   |   | 7 |   |   |   | 22 | 550 |
+| Diseñador                         |   |   | 9 |   |   |   |   | 8 |   |   |   |   | 7 |   |   | 24 | 600 |
+| Programador 1                     |   |   |   | 8 |   |   |   |   | 7 |   |   |   |   | 5 |   | 20 | 500 |
+| Programador 2                     |   |   |   | 8 |   |   |   |   | 7 |   |   |   |   | 5 |   | 20 | 500 |
+| Tester                            |   |   |   |   | 8 |   |   |   |   | 5 |   |   |   |   | 4 | 17 | 425 |
+| **Total horas**                   | 46 |   |   |   |   | 37 |   |   |   |   | 30 |   |   |   |   | 113 |   |
+| **Total coste**                   | 1150 |   |   |   |   | 925 |   |   |   |   | 750 |   |   |   |   | 2825 |   |
+| **Agenda**                        | 5 |   |   |   |   | 4 |   |   |   |   | 4 |   |   |   |   | 13 |   |
+
+
