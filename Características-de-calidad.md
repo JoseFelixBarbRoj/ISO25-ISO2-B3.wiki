@@ -137,3 +137,19 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 | **Total horas**                   | 30 |   |   |   |   | 23 |   |   |   |   | 36 |   |   |   |   | 89 |   |
 | **Total coste**                   | 750 |   |   |   |   | 575 |   |   |   |   | 900 |   |   |   |   | 2225 |   |
 | **Agenda**                        | 4 |   |   |   |   | 3 |   |   |   |   | 4 |   |   |   |   | 11 |   |
+
+
+| Personas                          | It19 - Construcción - CDU14 |   |   |   |   | It20 - Construcción - CDU15 |   |   |   |   | It21 - Construcción - CDU16 |   |   |   |   | Totales |   |
+|----------------------------------|--------------------------|---|---|---|---|--------------------------|---|---|---|---|--------------------------|---|---|---|---|--------|---|
+|                                  | R | A | D | I | P | R | A | D | I | P | R | A | D | I | P | Horas | Coste |
+| Experto para la captura de requisitos | 4 |   |   |   |   | 3 |   |   |   |   | 2 |   |   |   |   | 9 | 225 |
+| Analista                          |   | 7 |   |   |   |   | 5 |   |   |   |   | 5 |   |   |   | 17 | 425 |
+| Diseñador                         |   |   | 8 |   |   |   |   | 7 |   |   |   |   | 7 |   |   | 22 | 550 |
+| Programador 1                     |   |   |   | 7 |   |   |   |   | 5 |   |   |   |   | 5 |   | 17 | 425 |
+| Programador 2                     |   |   |   | 5 |   |   |   |   | 4 |   |   |   |   | 4 |   | 13 | 325 |
+| Tester                            |   |   |   |   | 5 |   |   |   | 4 |   |   |   |   | 4 |   | 13 | 325 |
+| **Total horas**                   | 36 |   |   |   |   | 28 |   |   |   |   | 27 |   |   |   |   | 91 |   |
+| **Total coste**                   | 900 |   |   |   |   | 700 |   |   |   |   | 675 |   |   |   |   | 2275 |   |
+| **Agenda**                        | 4 |   |   |   |   | 3 |   |   |   |   | 3 |   |   |   |   | 10 |   |
+
+
