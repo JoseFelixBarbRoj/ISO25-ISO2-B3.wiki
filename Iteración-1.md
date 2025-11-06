@@ -68,7 +68,7 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 [Diagramas_design_it1.zip](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
 
-[<img src="https://media.licdn.com/dms/image/v2/C510BAQFGjkYhPJ9ZKg/company-logo_200_200/company-logo_200_200/0/1631357125051?e=2147483647&v=beta&t=rLQZ3zhjwvTxv69lvkdFqvn7QdqsukRXPK3eCZhigHc" alt="Excel" width="70"/>](https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119)
+[<img src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
 
 
 ## 💼 4. Implementación
