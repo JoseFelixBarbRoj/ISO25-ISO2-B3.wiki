@@ -1,1 +1,56 @@
-.
+# Características de la calidad
+
+En este apartado, discutiremos las características de calidad que deberá de tener el sistema desarrollado, considerando tanto la adecuación funcional como aspectos no funcionales. 
+
+---
+
+## Seguridad
+
+**Por qué la elegimos:**  
+El sistema maneja SSO (RF1), derechos sobre recursos (RF5, RF17), trazas y auditorías (RF27), y roles/permisos (RF26) para múltiples perfiles y operaciones sensibles (RF19–RF23). Sin confidencialidad, integridad, no repudio, responsabilidad y autenticidad no hay confianza. 
+
+**Cómo implementarla:**  
+- Implementar un sistema que compruebe la identidad de cada usuario (autenticidad) y aplique permisos por rol visibles.  
+- Implementar sistemas que protejan y cifren los datos personales y de investigación (confidencialidad).  
+- Implementar un sistema de verificación capaz de detectar cambios indebidos en los datos (integridad).  
+- Crear algo que deje constancia de quién hizo qué y cuándo y no permita negar acciones (responsabilidad y no repudio).  
+
+**Evaluación:**  
+Auditorías sin hallazgos críticos, revisión de muestras de trazas completas, ≥99% de accesos indebidos bloqueados y recorrido de casos por rol sin “huecos” de autorización.  
+
+---
+
+## Fiabilidad
+
+**Por qué la elegimos:**  
+Préstamos, reservas, renovaciones, notificaciones e integraciones (RF4, RF8–RF11, RF21–RF22, RF28) deben funcionar siempre. Aquí importan madurez, disponibilidad, tolerancia a fallos y capacidad de recuperación. Al fin y al cabo, el sistema que se pide implementar es un sistema de gestión donde se realizan transacciones que deben realizarse de forma adecuada.  
+
+**Cómo implementarla:**  
+- Implementar mecanismos que permitan mantener operativas las tareas esenciales, aunque falle una parte (tolerancia a fallos).  
+- Implementar un mecanismo que reintente entregas de notificaciones y operaciones.  
+- Implementar un sistema de rollback, que permita recuperar el servicio y los datos recientes (capacidad de recuperación).  
+- Planificar mantenimientos fuera de hora punta y disponer de sistemas de notificación de incidencias en tiempo real (madurez y disponibilidad).  
+
+**Evaluación:**  
+Objetivo de disponibilidad mensual ≥ 99%, tiempo medio de recuperación acotado (p. ej. < 1 h en servicios críticos) y simulacros de fallo donde el sistema vuelve al estado operativo sin perder reservas/préstamos.  
+
+---
+
+## Capacidad de uso
+
+**Por qué la elegimos:**  
+La mayoría de las interacciones son de estudiantes y docentes (RF2–RF12). Si las tareas frecuentes no son evidentes, baja la adopción y sube el soporte. La capacidad de uso incluye reconocer su adecuación, ser usado, protección contra errores, estética, aprendizaje y accesibilidad.  
+
+**Cómo implementarla:**  
+- Implementar desde el inicio atajos a las tareas clave (búsqueda, reservar, renovar).  
+- Implementar un sistema o una navegación que guíe paso a paso y permita deshacer/confirmar para evitar errores.  
+- Diseñar y mantener una interfaz limpia y coherente, con una correcta disposición de sus elementos.  
+- Mostrar ayudas breves y ejemplos (tooltips para ayuda contextual y documentación del sistema para ayuda general).  
+- Diseñar el sistema para que pueda usarse con teclado, lectores y buen contraste en diferentes dispositivos.  
+
+**Evaluación:**  
+Pruebas con usuarios: tareas clave en < 1 minuto, cuestionario de satisfacción y verificación de accesibilidad nivel AA en pantallas principales.  
+
+---
+
+Para la gestión de calidad hemos supuesto que la consideración de las anteriores características de la calidad tendrá un efecto equivalente al aumento en un 25% del esfuerzo de todas las disciplinas en todas las iteraciones, a continuación, está el resultado de este aumento en las iteraciones:
