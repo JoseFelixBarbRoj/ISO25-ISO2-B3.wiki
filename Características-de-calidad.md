@@ -1,5 +1,3 @@
-# Características de la calidad
-
 En este apartado, discutiremos las características de calidad que deberá de tener el sistema desarrollado, considerando tanto la adecuación funcional como aspectos no funcionales. 
 
 ---
