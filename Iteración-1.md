@@ -67,5 +67,13 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 [Diagramas_design_it1.zip](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
 
 
+## 4. Implementación
 
+A continuación se explica como los implementadores han desarrollado la iteracion 1
 
+Se a creado un proyecto maven, con el comando [mvn archetype:generate -DarchetypeArtifactId="maven-archetype-quickstart" -DarchetypeGroupId="org.apache.maven.archetypes" -DarchetypeVersion="1.4" -DgroupId="iso2" -DartifactId="lab_b3"]
+Esto genera el proyecto con el pom padre es el que maneja las dependencias del Junit.
+
+Despues se crea un pom hijo como nuevo modulo en una carpeta it1 donde está el src con las clases .java
+
+<img width="188" height="199" alt="image" src="https://github.com/user-attachments/assets/8b5e924f-b839-45a2-9ebd-ca6ac7debef3" />
