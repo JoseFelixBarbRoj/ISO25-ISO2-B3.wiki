@@ -66,3 +66,6 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 [Diagramas_design_it1.zip](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
 
+
+
+
