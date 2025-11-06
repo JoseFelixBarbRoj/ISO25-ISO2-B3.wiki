@@ -1,6 +1,6 @@
 # 🏫 Universidad de Castilla-La Mancha
 
-![Logo UCLM](https://campusvirtual.uclm.es/pluginfile.php/1/core_admin/logocompact/300x300/1760604903/Logo_UCLM_40.png)
+![Logo UCLM](<img width="300" height="130" alt="image" src="https://github.com/user-attachments/assets/44d902e7-f709-4ad5-b4cf-4e777c0cd632" />)
 
 
 ---
