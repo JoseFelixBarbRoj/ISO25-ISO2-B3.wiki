@@ -86,7 +86,7 @@ Despues se crea un pom hijo como nuevo modulo en una carpeta it1 donde está el 
 
 ## 💼 5. Testing
 Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias. 
-<img width="1304" height="532" alt="image" src="https://github.com/user-attachments/assets/2c1119c5-be7e-4839-84c1-cbe30ab3f8cb" />
+<img width="1604" height="532" alt="image" src="https://github.com/user-attachments/assets/2c1119c5-be7e-4839-84c1-cbe30ab3f8cb" />
 
 ## 💼 6. Construcción
 La build finalizó con 'BUILD SUCCESS', se generó el artefacto `it1-1.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it1-1.0-SNAPSHOT.jar`. 
