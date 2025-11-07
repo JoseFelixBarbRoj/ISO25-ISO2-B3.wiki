@@ -21,6 +21,7 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama de clases de análisis del cliente. Objetivo: Representar cómo los componentes del cliente colaboran para permitir que el estudiante busque y consulte el catálogo bibliográfico general.
 
+<img width="693" height="93" alt="Consulta" src="https://github.com/user-attachments/assets/f9ce9fb3-5e0a-4fe8-9d08-c8906e263cbe" />
 
 
 -Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo los componentes del servidor colaboran para procesar la consulta de catálogo bibliográfico (y su/sus respectivo(s) libros) y devolver los resultados al cliente.
@@ -29,6 +30,6 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Proyecto .vpp:
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>]()
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23417322/Proyecto_DCU_RF2.zip)
 
 Proyecto_DCU_RF2.zip
