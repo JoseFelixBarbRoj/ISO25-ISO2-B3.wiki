@@ -21,6 +21,7 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama de clases de análisis del cliente. Objetivo: Representar cómo los componentes del cliente colaboran para permitir que el estudiante busque y consulte el catálogo bibliográfico general.
 
+<img width="638" height="117" alt="DC" src="https://github.com/user-attachments/assets/4e58892e-4d16-4455-acb4-330b3c5bb947" />
 
 -Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo los componentes del servidor colaboran para procesar la consulta de catálogo bibliográfico (y su/sus respectivo(s) libros) y devolver los resultados al cliente.
 
