@@ -23,4 +23,6 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo los componentes del servidor colaboran para procesar la consulta de catálogo bibliográfico (y su/sus respectivo(s) libros) y devolver los resultados al cliente.
 
+<img width="723" height="208" alt="DS" src="https://github.com/user-attachments/assets/159b405c-1cc1-46a7-a486-8f3872220aaa" />
+
 -Proyecto .vpp:
