@@ -92,5 +92,6 @@ Se realizó la validación técnica del módulo mediante Maven. Se ejecutó prim
 La build finalizó con 'BUILD SUCCESS', se generó el artefacto `it1-1.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it1-1.0-SNAPSHOT.jar`. 
 <img width="726" height="245" alt="image" src="https://github.com/user-attachments/assets/92e1e000-cdb5-46d0-8e70-d6834cd26436" />
 
-
+## Fix de implementación y test
+Hemos cambiado el nombre de la capa de persistencia del cliente de Agente a Proxy. Por consecuencia, hemos cambiado los test de AgenteTest a ProxyTest. Las debidas implementaciones han sido probadas con los mismo comandos, funciona y se construye todo a la perfección. No se insertan fotos ya que el resultado es bastante parecido al original solo cambiando que el nombre de la clase AgenteTest ahora se llama ProxyTest.
 
