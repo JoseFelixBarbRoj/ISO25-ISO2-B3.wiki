@@ -10,12 +10,12 @@ Este requisito se corresponde con el caso de uso CDU2 tal y como se planificó y
 
 A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 2:
 
--Diagrama casos de uso del cliente. Objetivo: 
+-Diagrama casos de uso del cliente. Objetivo: Representar cómo los usuarios (estudiantes/docentes) interactúan desde el cliente para buscar y consultar el catálogo bibliográfico general.
 
--Diagrama casos de uso del servidor. Objetivo: 
+-Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el sistema servidor procesa la búsqueda y consulta del catálogo bibliográfico.
 
--Diagrama de clases de análisis del cliente. Objetivo: 
+-Diagrama de clases de análisis del cliente. Objetivo: Representar cómo los componentes del cliente colaboran para permitir que el estudiante busque y consulte el catálogo bibliográfico general.
 
--Diagrama de clases de análisis del servidor. Objetivo: 
+-Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo los componentes del servidor colaboran para procesar la consulta de catálogo bibliográfico (y su/sus respectivo(s) libros) y devolver los resultados al cliente.
 
 -Proyecto .vpp:
