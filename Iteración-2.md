@@ -12,7 +12,12 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo los usuarios (estudiantes/docentes) interactúan desde el cliente para buscar y consultar el catálogo bibliográfico general.
 
+<img width="483" height="306" alt="RF2_EC" src="https://github.com/user-attachments/assets/086130bc-6e0f-4580-a91d-bf2d82bf91d1" />
+
 -Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el sistema servidor procesa la búsqueda y consulta del catálogo bibliográfico.
+
+<img width="664" height="330" alt="RF2_ES" src="https://github.com/user-attachments/assets/c7d12473-b0e9-4d28-8097-7350fc1c4827" />
+
 
 -Diagrama de clases de análisis del cliente. Objetivo: Representar cómo los componentes del cliente colaboran para permitir que el estudiante busque y consulte el catálogo bibliográfico general.
 
