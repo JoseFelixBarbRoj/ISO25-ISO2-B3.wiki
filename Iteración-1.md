@@ -45,27 +45,27 @@ A continuación, se mostrarán los diagramas de clases y de secuencia del client
 -Diagrama de clases del cliente.  
 Objetivo: Representar las clases concretas del cliente.
 
-<img width="688" height="236" alt="it1ClaseCliente" src="https://github.com/user-attachments/assets/491fdb9e-0935-4830-ae4a-98a410deb62a" />
+<img width="698" height="249" alt="image" src="https://github.com/user-attachments/assets/c2b10202-4921-4ef9-a511-335aaf74033d" />
 
 -Diagrama de clases del servidor.  
 Objetivo: Mostrar las clases concretas del servidor.
 
-<img width="807" height="196" alt="it1ClaseServidor" src="https://github.com/user-attachments/assets/b789443c-9b60-460f-909a-3714c7150151" />
+<img width="807" height="196" alt="it1ClaseServidor" src="https://github.com/user-attachments/assets/1b4c5ff6-4686-4205-a5b8-545a835130b8" />
 
 -Diagrama de secuencia del cliente.  
 Objetivo: Representar la secuencia de acciones concretas del cliente.
 
-<img width="672" height="227" alt="it1SecuenciaCliente" src="https://github.com/user-attachments/assets/05f09836-6607-4b8e-b2f7-53cd201d0325" />
+<img width="873" height="305" alt="image" src="https://github.com/user-attachments/assets/31006707-1e23-4b47-9867-041d14cffaef" />
 
 -Diagrama de secuencia del servidor.  
 Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
-<img width="750" height="230" alt="it1SecuenciaServidor" src="https://github.com/user-attachments/assets/ed67d82a-5e5d-41fc-a44c-0f680d52b5a8" />
+<img width="750" height="230" alt="it1SecuenciaServidor" src="https://github.com/user-attachments/assets/a66ab32e-c925-4c17-9d80-d602d803ee9d" />
 
 -Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23372612/Diagramas_design_it1.zip)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23417013/Diagramas_design_it1.zip)
 
 Diagramas_design_it1.zip
 
