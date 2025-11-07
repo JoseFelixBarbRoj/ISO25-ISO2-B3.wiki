@@ -30,5 +30,4 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 -Proyecto .vpp:
 
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23416021/Proyecto_DCU_RF2.zip)
-
-Proyecto_DCU_RF1.zip
+Proyecto_DCU_RF2.zip
