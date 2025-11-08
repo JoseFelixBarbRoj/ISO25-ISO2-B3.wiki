@@ -193,3 +193,10 @@ Para la gestión de calidad hemos supuesto que la consideración de las anterior
 | **Total horas**                   | 23 |   |   |   |   | 31 |   |   |   |   | 23 |   |   |   |   | 77 |   |
 | **Total coste**                   | 575 |   |   |   |   | 775 |   |   |   |   | 575 |   |   |   |   | 1925 |   |
 | **Agenda**                        | 3 |   |   |   |   | 4 |   |   |   |   | 3 |   |   |   |   | 10 |   |
+
+
+Por tanto, el esfuerzo en horas, el coste en euros y la duración del proyecto en días son: 
+
+|Horas |1291|
+|Coste|32275|
+|Agenda|115|
