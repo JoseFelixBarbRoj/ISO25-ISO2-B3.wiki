@@ -1,6 +1,17 @@
-reunión 10 del 11 a las 9:30
+# Reunión - Lunes 10 de noviembre de 2025, 9:30
 
-no falta nadie
+**Asistencia:** no falta nadie  
 
-supervisando iteración 2
-hemos cambiado el diseño del agente(proxy) en la iteración 1 las llamadas remotas.
+---
+
+## Supervisando iteración 2
+
+- Se ha realizado la **supervisión de la iteración 2**.  
+- Se ha **cambiado el diseño del agente (proxy)** respecto a la iteración 1, modificando la forma en que se realizan las **llamadas remotas**.  
+
+---
+
+## Feedback
+
+La reunión ha servido para revisar los cambios implementados y comprobar que la nueva estructura del proxy mejora la comunicación y organización del código.  
+No se han detectado incidencias importantes.  
