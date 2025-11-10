@@ -33,3 +33,34 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23417322/Proyecto_DCU_RF2.zip)
 
 Proyecto_DCU_RF2.zip
+
+## 🎨 3. Diagramas de diseño
+
+A continuación, se mostrarán los diagramas de clases y de secuencia del cliente y servidor correspondientes al requisito funcional de la iteración 2:
+
+-Diagrama de clases del cliente.  
+Objetivo: Representar las clases concretas del cliente.
+
+<img width="697" height="234" alt="image" src="https://github.com/user-attachments/assets/b011c804-aea9-426a-bdfc-e2b51876ccbb" />
+
+-Diagrama de clases del servidor.  
+Objetivo: Mostrar las clases concretas del servidor.
+
+<img width="603" height="300" alt="image" src="https://github.com/user-attachments/assets/e2e895c2-c6cd-42d6-870d-be17b2800e91" />
+
+-Diagrama de secuencia del cliente.  
+Objetivo: Representar la secuencia de acciones concretas del cliente.
+
+<img width="772" height="319" alt="image" src="https://github.com/user-attachments/assets/ecd86196-841a-4ff1-a479-62a1a5aac104" />
+
+-Diagrama de secuencia del servidor.  
+Objetivo: Mostrar la secuencia de acciones concretas del servidor.
+
+<img width="784" height="486" alt="image" src="https://github.com/user-attachments/assets/b11a4ccc-64e2-4d22-b9e8-4ae29b7a80cd" />
+
+-Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23449738/Diagramas_design_it2.zip)
+
+Diagramas_design_it2.zip
