@@ -69,7 +69,7 @@ Diagramas_design_it2.zip
 
 A continuación se explica como los implementadores han desarrollado la iteracion 2
 
-Se a creado un proyecto maven, con el comando 
+Se ha creado un proyecto maven, con el comando 
 
 [mvn archetype:generate -DarchetypeArtifactId="maven-archetype-quickstart" -DarchetypeGroupId="org.apache.maven.archetypes" -DarchetypeVersion="1.4" -DgroupId="iso2" -DartifactId="lab_b3"]
 
