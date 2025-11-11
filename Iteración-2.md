@@ -64,3 +64,20 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23449738/Diagramas_design_it2.zip)
 
 Diagramas_design_it2.zip
+
+## 💼 4. Implementación
+
+A continuación se explica como los implementadores han desarrollado la iteracion 2
+
+Se a creado un proyecto maven, con el comando 
+
+[mvn archetype:generate -DarchetypeArtifactId="maven-archetype-quickstart" -DarchetypeGroupId="org.apache.maven.archetypes" -DarchetypeVersion="1.4" -DgroupId="iso2" -DartifactId="lab_b3"]
+
+Esto genera el proyecto con el pom padre es el que maneja las dependencias del Junit.
+
+Despues se crea un pom hijo como nuevo modulo en una carpeta it2 donde está el src con las clases .java
+
+Este nuevo proyecto se añade con la it1 pasada
+
+<img width="292" height="130" alt="image" src="https://github.com/user-attachments/assets/beac5544-5512-4d02-b7ab-1d69184a684d" />
+
