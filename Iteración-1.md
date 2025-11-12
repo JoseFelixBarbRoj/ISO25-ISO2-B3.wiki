@@ -84,12 +84,16 @@ Despues se crea un pom hijo como nuevo modulo en una carpeta it1 donde está el 
 <img width="188" height="199" alt="image" src="https://github.com/user-attachments/assets/8b5e924f-b839-45a2-9ebd-ca6ac7debef3" />
 
 Clases añadidas en la iteracion 1:
-** Cliente **
+
+`Cliente`
+
 > Controlador_autentificacion.java
 > Usuario.java
 > Proxy.java
 > Pantalla_login_sso.java (Contiene el main)
-** Servidor **
+
+`Servidor`
+
 > Controlador_sesion.java
 > UsuarioServ.java
 > Agente.java
