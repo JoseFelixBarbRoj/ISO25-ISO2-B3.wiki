@@ -85,7 +85,7 @@ En la carpeta src de esta iteración 2 se ha implementado dentro del cliente las
 
 ## 🧪 5. Testing
 <img width="1263" height="525" alt="image" src="https://github.com/user-attachments/assets/79ba6548-eb4e-4b8d-aae6-5dd93d4f3afa" />
-En la iteración **it2** se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo mvn clean verify, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
 
 ## 🛠️ 6. Construcción
 <img width="733" height="135" alt="image" src="https://github.com/user-attachments/assets/5f66949d-e160-42ba-90e9-1481c5cfe234" />
