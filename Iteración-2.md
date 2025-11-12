@@ -82,3 +82,12 @@ Este nuevo proyecto se añade con la it1 pasada
 <img width="292" height="130" alt="image" src="https://github.com/user-attachments/assets/beac5544-5512-4d02-b7ab-1d69184a684d" />
 
 En la carpeta src de esta iteración 2 se ha implementado dentro del cliente las clases Catalogo y Control_consulta dentro de la capa de dominio, la clase Proxy en la capa de persistencia y la clase IU_buscar_catalogo en la clase de presentación. Mientras que en servidor se ha implementado la case Catologo, Control_catalogo y Libro en la capa de dominio, la clase Agente en la capa de persistencia y la clase IU_consultar_catalogo en la capa de presentación
+
+## 🧪 5. Testing
+<img width="1263" height="525" alt="image" src="https://github.com/user-attachments/assets/79ba6548-eb4e-4b8d-aae6-5dd93d4f3afa" />
+En la iteración **it2** se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="733" height="135" alt="image" src="https://github.com/user-attachments/assets/5f66949d-e160-42ba-90e9-1481c5cfe234" />
+
+La build finalizó con **BUILD SUCCESS**, se generó el artefacto `it2-1.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it2-1.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
