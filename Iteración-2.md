@@ -81,3 +81,4 @@ Este nuevo proyecto se añade con la it1 pasada
 
 <img width="292" height="130" alt="image" src="https://github.com/user-attachments/assets/beac5544-5512-4d02-b7ab-1d69184a684d" />
 
+En la carpeta src de esta iteración 2 se ha implementado dentro del cliente las clases Catalogo y Control_consulta dentro de la capa de dominio, la clase Proxy en la capa de persistencia y la clase IU_buscar_catalogo en la clase de presentación. Mientras que en servidor se ha implementado la case Catologo, Control_catalogo y Libro en la capa de dominio, la clase Agente en la capa de persistencia y la clase IU_consultar_catalogo en la capa de presentación
