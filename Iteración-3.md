@@ -9,6 +9,7 @@ Este requisito se corresponde con el caso de uso CDU3 tal y como se planificó y
 ## **🧩2. Diagramas de análisis**
 
 A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 3:
+
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo los estudiantes/docentes interactúan desde el cliente para buscar y consultar material bibliográfico vinculado a sus asignaturas matriculadas o impartidas.
  
 -Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el sistema servidor procesa la búsqueda y consulta de material bibliográfico específico para cada asignatura.
