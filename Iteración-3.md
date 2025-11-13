@@ -12,11 +12,22 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo los estudiantes/docentes interactúan desde el cliente para buscar y consultar material bibliográfico vinculado a sus asignaturas matriculadas o impartidas.
  
+<img width="717" height="453" alt="CUC" src="https://github.com/user-attachments/assets/f0ea0b48-e6bf-456b-b0ff-6b844834fc85" />
+
 -Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el sistema servidor procesa la búsqueda y consulta de material bibliográfico específico para cada asignatura.
  
+<img width="917" height="461" alt="CUS" src="https://github.com/user-attachments/assets/d7cbfb15-c592-4c02-a134-eb2e6272d16a" />
+
 -Diagrama de clases de análisis del cliente. Objetivo: Reflejar cómo los componentes del cliente colaboran para que en nuestro catálogo se realicen las búsquedas y consultas del material bibliográfico filtrado por asignaturas. 
  
+<img width="998" height="120" alt="AC" src="https://github.com/user-attachments/assets/101ebf69-d5b1-4a5e-b6ab-b277cd02fd9c" />
+
 -Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo los componentes del servidor colaboran para que el estudiante consulte en el sistema el catálogo y sus libros correspondientes a una asignatura concreta. 
  
+<img width="1102" height="298" alt="AS" src="https://github.com/user-attachments/assets/7ce410f9-97f0-4657-b02b-4bae7f7f5ca8" />
+
 -Proyecto .vpp:
  
+<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/2c292522-99a9-439f-bcc3-d52ac76ff1ec" />
+
+Proyecto_DCU_RF3.vpp
