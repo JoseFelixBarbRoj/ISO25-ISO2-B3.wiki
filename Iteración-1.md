@@ -50,7 +50,7 @@ Objetivo: Representar las clases concretas del cliente.
 -Diagrama de clases del servidor.  
 Objetivo: Mostrar las clases concretas del servidor.
 
-<img width="807" height="196" alt="it1ClaseServidor" src="https://github.com/user-attachments/assets/1b4c5ff6-4686-4205-a5b8-545a835130b8" />
+<img width="1118" height="271" alt="image" src="https://github.com/user-attachments/assets/ff9ffea5-e4a9-44cc-8a81-0d92311f9e2a" />
 
 -Diagrama de secuencia del cliente.  
 Objetivo: Representar la secuencia de acciones concretas del cliente.
@@ -60,12 +60,12 @@ Objetivo: Representar la secuencia de acciones concretas del cliente.
 -Diagrama de secuencia del servidor.  
 Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
-<img width="750" height="230" alt="it1SecuenciaServidor" src="https://github.com/user-attachments/assets/a66ab32e-c925-4c17-9d80-d602d803ee9d" />
+<img width="771" height="227" alt="image" src="https://github.com/user-attachments/assets/3f44515a-f9bf-4349-993c-8a1a93f9ef54" />
 
 -Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" alt="Excel" width="70"/>](https://github.com/user-attachments/files/23417013/Diagramas_design_it1.zip)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23554769/Diagramas_design_it1.zip)
 
 Diagramas_design_it1.zip
 
