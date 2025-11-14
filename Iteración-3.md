@@ -1,6 +1,6 @@
 ## **📋1. Especificación de requisitos**
 
-En la primera iteración se implementará por completo el siguiente requisito funcional de los identificados en la fase de inicio:
+En la iteración 3 se implementará por completo el siguiente requisito funcional de los identificados en la fase de inicio:
 
 -RF3: Los estudiantes/docentes pueden buscar y consultar material bibliográfico de las asignaturas matriculadas/impartidas.
 
