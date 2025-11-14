@@ -1,6 +1,6 @@
 ## **📋1. Especificación de requisitos**
 
-En la primera iteración se implementará por completo el siguiente requisito funcional de los identificados en la fase de inicio:
+En esta segunda iteración se implementará por completo el siguiente requisito funcional de los identificados en la fase de inicio:
 
 -RF2: Los estudiantes/docentes pueden buscar y consultar catálogos bibliográficos en general.
 
