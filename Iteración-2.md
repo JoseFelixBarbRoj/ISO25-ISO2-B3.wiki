@@ -41,22 +41,22 @@ A continuación, se mostrarán los diagramas de clases y de secuencia del client
 -Diagrama de clases del cliente.  
 Objetivo: Representar las clases concretas del cliente.
 
-<img width="697" height="234" alt="image" src="https://github.com/user-attachments/assets/b011c804-aea9-426a-bdfc-e2b51876ccbb" />
+<img width="756" height="246" alt="image" src="https://github.com/user-attachments/assets/d20c77c4-f267-435e-bec7-2905938ecc5a" />
 
 -Diagrama de clases del servidor.  
 Objetivo: Mostrar las clases concretas del servidor.
 
-<img width="603" height="300" alt="image" src="https://github.com/user-attachments/assets/e2e895c2-c6cd-42d6-870d-be17b2800e91" />
+<img width="713" height="319" alt="image" src="https://github.com/user-attachments/assets/1379ae30-1e91-43d3-b815-ecce5a2875b4" />
 
 -Diagrama de secuencia del cliente.  
 Objetivo: Representar la secuencia de acciones concretas del cliente.
 
-<img width="772" height="319" alt="image" src="https://github.com/user-attachments/assets/ecd86196-841a-4ff1-a479-62a1a5aac104" />
+<img width="789" height="309" alt="image" src="https://github.com/user-attachments/assets/39c3fc8d-8f32-449a-9e4d-7b373cb3bdce" />
 
 -Diagrama de secuencia del servidor.  
 Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
-<img width="784" height="486" alt="image" src="https://github.com/user-attachments/assets/b11a4ccc-64e2-4d22-b9e8-4ae29b7a80cd" />
+<img width="789" height="416" alt="image" src="https://github.com/user-attachments/assets/0baf463e-ad5e-49d3-ab0e-2b9a678ef14a" />
 
 -Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
