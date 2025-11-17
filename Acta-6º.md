@@ -34,8 +34,6 @@
 
 ---
 
-## Política de ramas
-
 Política de ramas: dada una aplicación multicomponente, en este caso cliente-servidor, y siguiendo el estilo recomendado por GitFlow, realmente se tienen en la industria 2 alternativas ampliamente aceptadas:
 
 - **Monorepo**  
