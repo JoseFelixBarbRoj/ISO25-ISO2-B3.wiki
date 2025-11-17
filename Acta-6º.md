@@ -24,7 +24,7 @@
 ### Issues completados en Iteración 3
 - #19  
 - #20  
-- (#21)[https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/21]
+- [#21](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/21)
 
 ### Issues de tipo *fix*
 - #13  
