@@ -69,3 +69,14 @@ Diagramas_design_it3.zip
 ## 2. Implementación
 
 Implementacion terminada de la iteracion 3 con pequeños fix de parametros
+
+
+## 🧪 5. Testing
+<img width="1274" height="560" alt="image" src="https://github.com/user-attachments/assets/d4591a66-4ade-41c4-9a21-001403401353" />
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo mvn clean verify, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="739" height="129" alt="image" src="https://github.com/user-attachments/assets/5a484954-34b3-4f51-abf8-1e5b54e0a5b8" />
+La build finalizó con BUILD SUCCESS, se generó el artefacto it3-1.0-SNAPSHOT.jar en la carpeta target/ y se comprobó que el .jar se ejecutaba correctamente mediante java -jar it3-1.0-SNAPSHOT.jar. Finalmente, se lanzó mvn clean install para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
+
+
