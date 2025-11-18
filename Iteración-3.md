@@ -66,9 +66,40 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 Diagramas_design_it3.zip
 
-## 2. Implementación
+## 💼 4. Implementación
 
-Implementacion terminada de la iteracion 3 con pequeños fix de parametros
+
+A continuación se explica como los implementadores han desarrollado la iteracion 3
+
+Se ha añadido un nuevo módulo de Maven con nombre it3, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages.
+
+Clases añadidas en la iteración 3:
+
+`Cliente`
+
+> Control_consulta.java
+
+> Catalogo.java
+
+> Proxy.java
+
+> IU_buscar_catalogo.java (Contiene el main)
+
+`Servidor`
+
+> Controlador_catalogo.java
+
+> Estudiante.java
+
+> Libro.java
+
+> Catalogo.java
+
+> Agente.java
+
+> IU_consultar_catalogo.java
+
+
 
 
 ## 🧪 5. Testing
