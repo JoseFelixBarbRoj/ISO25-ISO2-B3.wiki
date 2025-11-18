@@ -79,6 +79,6 @@ Se realizó la validación técnica del módulo mediante Maven. Se ejecutó prim
 ## 🛠️ 6. Construcción
 <img width="739" height="129" alt="image" src="https://github.com/user-attachments/assets/5a484954-34b3-4f51-abf8-1e5b54e0a5b8" />
 
-La build finalizó con BUILD SUCCESS, se generó el artefacto it3-1.0-SNAPSHOT.jar en la carpeta target/ y se comprobó que el .jar se ejecutaba correctamente mediante java -jar it3-1.0-SNAPSHOT.jar. Finalmente, se lanzó mvn clean install para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
+La build finalizó con BUILD SUCCESS, se generó el artefacto it3-1.0-SNAPSHOT.jar en la carpeta target/ y se comprobó que el .jar se ejecutaba correctamente mediante java -jar it3-1.0-SNAPSHOT.jar. Finalmente, se lanzó 'mvn clean install' para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
 
 
