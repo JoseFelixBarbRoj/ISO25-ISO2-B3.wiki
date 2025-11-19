@@ -9,6 +9,7 @@ Este requisito se corresponde con el caso de uso CDU4 tal y como se planificó y
 ## **🧩2. Diagramas de análisis**
 
 A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 4:
+
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo el estudiante/docente interactúa desde el cliente para realizar reservas y renovaciones de préstamos del material bibliográfico.
 
 -Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el sistema servidor gestiona las solicitudes de reserva y renovación de préstamos recibidas desde el cliente. 
