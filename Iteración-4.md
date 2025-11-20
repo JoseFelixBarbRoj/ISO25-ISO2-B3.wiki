@@ -61,3 +61,39 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23651476/Diagramas_design_it4.zip)
 
 Diagramas_design_it4.zip
+
+## 💼 4. Implementación
+
+A continuación se explica como los implementadores han desarrollado la iteracion 4
+
+Se ha añadido un nuevo módulo de Maven con nombre it4, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages.
+
+Clases añadidas en la iteración 4:
+
+`Cliente`
+
+> Control_renovacion.java
+
+> Control_reserva.java
+
+> Usuario.java
+
+> Proxy.java
+
+> IU_renovacion.java (Contiene el main)
+
+> IU_reserva.java
+
+`Servidor`
+
+> Control_renovaciones.java
+
+> Control_reservas.java
+
+> Prestamo.java
+
+> Agente.java
+
+> IU_gestion_renovaciones.java
+
+> IU_gestion_reservas.java
