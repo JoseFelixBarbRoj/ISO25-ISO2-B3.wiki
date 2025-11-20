@@ -27,6 +27,11 @@ Haz clic en el icono correspondiente para abrir o descargar cada documento
 [<img src="https://img.freepik.com/vector-premium/gente-negocios-teniendo-reunion-medio-cuerpo-minimalista-linea-vectorial-plana-dibujo-dibujado_674398-3342.jpg" alt="Reunión 5" width="150"/>](./Acta-5º)  
 **Acta Reunión 5º**  
 
+---
+
+[<img src="https://img.freepik.com/vector-premium/gente-negocios-teniendo-reunion-medio-cuerpo-minimalista-linea-vectorial-plana-dibujo-dibujado_674398-3342.jpg" alt="Reunión 6" width="150"/>](./Acta-6º)  
+**Acta Reunión 6º** 
+
 </div>
 
 [🏠 Volver al Inicio](../Home)
