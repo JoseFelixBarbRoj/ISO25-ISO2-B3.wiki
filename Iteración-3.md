@@ -6,6 +6,7 @@ En la iteración 3 se implementará por completo el siguiente requisito funciona
 
 Este requisito se corresponde con el caso de uso CDU3 tal y como se planificó y especificó en la fase de inicio (iteración 0).
 
+
 ## **🧩2. Diagramas de análisis**
 
 A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 3:
@@ -66,8 +67,8 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 Diagramas_design_it3.zip
 
-## 💼 4. Implementación
 
+## 💼 4. Implementación
 
 A continuación se explica como los implementadores han desarrollado la iteracion 3
 
@@ -98,8 +99,6 @@ Clases añadidas en la iteración 3:
 > Agente.java
 
 > IU_consultar_catalogo.java
-
-
 
 
 ## 🧪 5. Testing
