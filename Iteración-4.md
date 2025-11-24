@@ -100,7 +100,7 @@ Clases añadidas en la iteración 4:
 
 ## 🧪 5. Testing
 <img width="1276" height="682" alt="image" src="https://github.com/user-attachments/assets/e3eb0968-d2f1-42d7-858d-09b33bed2317" />
-Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo 'mvn clean verify', que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
 
 ## 🛠️ 6. Construcción
 <img width="731" height="132" alt="image" src="https://github.com/user-attachments/assets/31d93bb9-1840-4da9-8005-78c1873e2249" />
