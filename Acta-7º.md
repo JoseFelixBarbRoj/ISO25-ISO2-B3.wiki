@@ -15,6 +15,7 @@
 Se ha acordado que a partir de ahora los **diagramas** se subirán tambián en una [carpeta](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/tree/develop/diagramas) en la parte de código.
 
 **Diagramas**
+
 ├─ Diseño
 
 │  ├─ it1
@@ -24,6 +25,7 @@ Se ha acordado que a partir de ahora los **diagramas** se subirán tambián en u
 │  ├─ it3
 
 │  └─ it4
+
 └─ Analisis
    ├─ it1
 
