@@ -100,10 +100,13 @@ Clases añadidas en la iteración 4:
 
 ## 🧪 5. Testing
 <img width="1276" height="682" alt="image" src="https://github.com/user-attachments/assets/e3eb0968-d2f1-42d7-858d-09b33bed2317" />
+
 Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
 
 ## 🛠️ 6. Construcción
 <img width="731" height="132" alt="image" src="https://github.com/user-attachments/assets/31d93bb9-1840-4da9-8005-78c1873e2249" />
+
 La build finalizó con BUILD SUCCESS, se generó el artefacto `it4-0.4.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -it4-0.4.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
 
-A partir de ahora usaremos Semantic Versioning para el archivo '.jar' generado por el 'mvn clean install'. Pasa del nombre de 'it4-1.0-SNAPSHOT.jar' a 'it4-0.4.0-SNAPSHOT.jar'
+
+A partir de ahora usaremos Semantic Versioning para el archivo `.jar` generado por el `mvn clean install`. Pasa del nombre de `it4-1.0-SNAPSHOT.jar` a `it4-0.4.0-SNAPSHOT.jar`.
