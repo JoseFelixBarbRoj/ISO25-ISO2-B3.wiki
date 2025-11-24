@@ -21,8 +21,4 @@
 - [#11](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/11)  
 - [#12](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/12)  
 
-### Issues completados en Iteración 3
-- [#19](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/19) 
-- [#20](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/20)
-- [#21](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/21)
-
+Mañana lanzaremos los issues para la iteración 5.
