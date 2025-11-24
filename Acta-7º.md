@@ -14,14 +14,15 @@
 
 ## Issues
 
-### Issues completados en Iteración 4
-*(añade aquí los enlaces reales)*  
-- Issue IT4-1  
-- Issue IT4-2  
-- Issue IT4-3  
+### Issues completados en Iteración 2
+- [#8](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/8)  
+- [#9](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/9)  
+- [#10](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/10)  
+- [#11](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/11)  
+- [#12](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/12)  
 
-### Nuevos Issues creados para Iteración 5
-*(añade aquí los enlaces reales)*  
-- Issue IT5-1  
-- Issue IT5-2  
-- Issue IT5-3  
+### Issues completados en Iteración 3
+- [#19](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/19) 
+- [#20](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/20)
+- [#21](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/21)
+
