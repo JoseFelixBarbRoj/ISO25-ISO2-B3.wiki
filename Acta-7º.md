@@ -12,6 +12,8 @@
 
 ---
 
+Se ha acordado que a partir de ahora los **diagramas** se subirán tambián en una [carpeta](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/tree/develop/diagramas) en la parte de código.
+
 ## Issues
 
 ### Issues completados en Iteración 2
