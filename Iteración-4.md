@@ -109,4 +109,4 @@ Se realizó la validación técnica del módulo mediante Maven. Se ejecutó prim
 La build finalizó con BUILD SUCCESS, se generó el artefacto `it4-0.4.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -it4-0.4.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
 
 
-A partir de ahora usaremos Semantic Versioning para el archivo `.jar` generado por el `mvn clean install`. Pasa del nombre de `it4-1.0-SNAPSHOT.jar` a `it4-0.4.0-SNAPSHOT.jar`.
+A partir de ahora usaremos Semantic Versioning para el archivo `.jar` generado por el `mvn clean install`. Pasa del nombre de `it4-1.0-SNAPSHOT.jar` a `it4-0.4.0-SNAPSHOT.jar`, siendo el dígito minor el número de la iteración.
