@@ -7,7 +7,7 @@
 ## Supervisando iteración 4
 
 - Se ha revisado el estado actual de la **iteración 4**.  
-- Se acuerda **aumentar el trabajo del tester**, quien a partir de ahora será también el responsable del **versionado de la rama `dev`**, aplicando **1 versión menor por cada iteración** (por ejemplo: 1.3.0 → 1.4.0).  
+- Se acuerda **aumentar el trabajo del tester**, quien a partir de ahora será también el responsable del **versionado de la rama `dev`**, aplicando **1 versión menor por cada iteración** (por ejemplo: 0.3.0 → 0.4.0).  
 - Se confirma el flujo de trabajo para el versionado y la responsabilidad del tester en asegurar que las versiones sean consistentes entre iteraciones.
 
 ---
