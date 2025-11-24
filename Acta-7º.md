@@ -15,10 +15,10 @@
 ## Issues
 
 ### Issues completados en Iteración 2
-- [#8](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/8)  
-- [#9](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/9)  
-- [#10](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/10)  
-- [#11](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/11)  
-- [#12](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/12)  
+- [#27](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/27)  
+- [#28](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/28)  
+- [#29](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/29)  
+- [#30](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/30)  
+- [#31](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/31)(Hoy)
 
 Mañana lanzaremos los issues para la iteración 5.
