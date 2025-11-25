@@ -24,4 +24,4 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo el servidor gestiona la validación de derechos y gestión de recursos electrónicos.
 
-<img width="856" height="266" alt="DS2 0" src="https://github.com/user-attachments/assets/49f066f1-ef1f-4725-853a-d30db2870c51" />
+<img width="625" height="266" alt="DS2 0" src="https://github.com/user-attachments/assets/49f066f1-ef1f-4725-853a-d30db2870c51" />
