@@ -22,6 +22,6 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 <img width="625" height="177" alt="RF5_DC" src="https://github.com/user-attachments/assets/005bff22-1891-4dad-bf80-13928b79b09a" />
 
--Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo el servidor gestiona la verificación de derechos y la entrega de recursos electrónicos.
+-Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo el servidor gestiona la validación de derechos y gestión de recursos electrónicos.
 
 <img width="856" height="266" alt="DS2 0" src="https://github.com/user-attachments/assets/49f066f1-ef1f-4725-853a-d30db2870c51" />
