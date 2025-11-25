@@ -58,10 +58,10 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 -Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/src/diagramas/Diseño/it5/iteracion5Cliente.vpp)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/diagramas/Diseño/it5/iteracion5Cliente.vpp)
 
 iteracion5Cliente.vpp
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/src/diagramas/Diseño/it5/iteracion5Servidor.vpp)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/diagramas/Diseño/it5/iteracion5Servidor.vpp)
 
 iteracion5Servidor.vpp
