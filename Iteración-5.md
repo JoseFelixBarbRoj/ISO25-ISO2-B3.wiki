@@ -12,8 +12,16 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo el estudiante/docente interactúa desde el cliente para verificar sus derechos y luego acceder a recursos electrónicos.
 
+<img width="511" height="272" alt="RF5_EC" src="https://github.com/user-attachments/assets/389ee105-2e99-4cf4-9ac9-d05af486edf3" />
+
 -Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el sistema servidor gestiona la verificación de derechos y concede acceso a recursos electrónicos.
+
+<img width="554" height="269" alt="RF5_ES" src="https://github.com/user-attachments/assets/a08db88c-5f06-43e6-882b-7588246352f9" />
 
 -Diagrama de clases de análisis del cliente. Objetivo: Mostrar la colaboración entre componentes cliente para verificar derechos y acceder a recursos electrónicos.
 
+<img width="625" height="177" alt="RF5_DC" src="https://github.com/user-attachments/assets/005bff22-1891-4dad-bf80-13928b79b09a" />
+
 -Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo el servidor gestiona la verificación de derechos y la entrega de recursos electrónicos.
+
+<img width="856" height="266" alt="DS2 0" src="https://github.com/user-attachments/assets/49f066f1-ef1f-4725-853a-d30db2870c51" />
