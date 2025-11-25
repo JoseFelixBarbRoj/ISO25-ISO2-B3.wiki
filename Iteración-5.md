@@ -31,3 +31,37 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 [<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/3a275b86-e6df-4eab-90d7-75b057ac5904" />](https://github.com/user-attachments/files/23752770/Proyecto_DCU_RF5.zip)
 
 Proyecto_DCU_RF5.vpp
+
+## 🎨 3. Diagramas de diseño
+
+A continuación, se mostrarán los diagramas de clases y de secuencia del cliente y servidor correspondientes al requisito funcional de la iteración 5:
+
+-Diagrama de clases del cliente.  
+Objetivo: Representar las clases concretas del cliente.
+
+<img width="916" height="295" alt="image" src="https://github.com/user-attachments/assets/889f38f3-7de6-411d-b985-675a4f0217ed" />
+
+-Diagrama de clases del servidor.
+Objetivo: Mostrar las clases concretas del servidor.
+
+<img width="947" height="238" alt="image" src="https://github.com/user-attachments/assets/8feceebc-91a6-42d8-9b76-8232f099a0ec" />
+
+-Diagrama de secuencia del cliente.  
+Objetivo: Representar la secuencia de acciones concretas del cliente.
+
+<img width="1016" height="502" alt="image" src="https://github.com/user-attachments/assets/cdfb4ff6-5aa6-4e9b-80ca-585a33301523" />
+
+-Diagrama de secuencia del servidor.  
+Objetivo: Mostrar la secuencia de acciones concretas del servidor.
+
+<img width="929" height="470" alt="image" src="https://github.com/user-attachments/assets/f9349523-b2ef-4d57-94e6-d30eb4d72821" />
+
+-Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/src/Diagramas/Diseño/it5/iteracion5Cliente.vpp)
+
+iteracion5Cliente.vpp
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/src/Diagramas/Diseño/it5/iteracion5Servidor.vpp)
+
+iteracion5Servidor.vpp
