@@ -65,3 +65,40 @@ iteracion5Cliente.vpp
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/diagramas/Diseño/it5/iteracion5Servidor.vpp)
 
 iteracion5Servidor.vpp
+
+
+## 💼 4. Implementación
+
+A continuación se explica como los implementadores han desarrollado la iteracion 5
+
+Se ha añadido un nuevo módulo de Maven con nombre it5, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages, tambien se ha cambiado el pom para facilitar los casos de prueba.
+
+Clases añadidas en la iteración 5:
+
+`Cliente`
+
+> Control_recursos.java
+
+> Control_verificacion.java
+
+> Usuario.java
+
+> Proxy.java
+
+> IU_recursos.java (Contiene el main)
+
+> IU_verificar.java
+
+`Servidor`
+
+> Control_gesition_recursos.java
+
+> Control_validar.java
+
+> Recursos.java
+
+> Agente.java
+
+> IU_acceso_recursos.java
+
+> IU_verificacion_derechos.java
