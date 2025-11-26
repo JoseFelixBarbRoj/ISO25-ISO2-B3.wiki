@@ -62,7 +62,7 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 iteracion5Cliente.vpp
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](/blob/develop/diagramas/Diseño/it5/iteracion5Servidor.vpp)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/blob/develop/diagramas/Dise%C3%B1o/it5/iteracion5Servidor.vpp)
 
 iteracion5Servidor.vpp
 
