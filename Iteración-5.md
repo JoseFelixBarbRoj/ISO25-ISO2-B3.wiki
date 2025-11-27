@@ -102,3 +102,14 @@ Clases añadidas en la iteración 5:
 > IU_acceso_recursos.java
 
 > IU_verificacion_derechos.java
+
+## 🧪 5. Testing
+<img width="1303" height="684" alt="image" src="https://github.com/user-attachments/assets/1d3c66eb-c4da-4318-a41a-0df5cd37702b" />
+
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="734" height="152" alt="image" src="https://github.com/user-attachments/assets/04956c94-d0fc-479c-873f-587958c7b617" />
+
+
+La build finalizó con BUILD SUCCESS, se generó el artefacto `it5-0.5.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -it5-0.5.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
