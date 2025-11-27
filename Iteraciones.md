@@ -40,4 +40,4 @@ Haz clic en la imagen correspondiente para acceder a cada una
 
 </div>
 
-[🏠 Volver al Inicio](../Home)
+[🏠 Volver al Inicio](./Home)
