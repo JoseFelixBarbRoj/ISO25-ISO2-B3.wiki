@@ -33,6 +33,11 @@ Haz clic en la imagen correspondiente para acceder a cada una
 # Iteracion 5
 [<img src="https://cdn-icons-png.flaticon.com/512/1055/1055644.png" alt="Iteración 5" width="120"/>](./Iteración-5)  
 
+---
+
+# Iteracion 6
+[<img src="https://cdn-icons-png.flaticon.com/512/1055/1055644.png" alt="Iteración 6" width="120"/>](./Iteración-6)  
+
 </div>
 
 [🏠 Volver al Inicio](../Home)
