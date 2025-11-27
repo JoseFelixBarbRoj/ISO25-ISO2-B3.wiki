@@ -25,7 +25,7 @@ Aquí encontrarás toda la información relacionada con la planificación, desar
 | Akil Espadas | Diseñador | [AkilEspa](https://github.com/AkilEspa) |
 | Darío López | Implementador | [DarioLopez6](https://github.com/DarioLopez6) |
 | Jose Antonio Estévez | Implementador | [Jose-Antonio-Estevez-Lopez](https://github.com/Jose-Antonio-Estevez-Lopez) |
-| Jose Felix Barba | Experto en requisitos y Coordinador | [JoseFelixBarbRoj](https://github.com/JoseFelixBarbRoj) |
+| Jose Felix Barba | Experto en requisitos/Coordinador | [JoseFelixBarbRoj](https://github.com/JoseFelixBarbRoj) |
 | Manuel Grillo | Analista | [ManuelGrilloNavas](https://github.com/ManuelGrilloNavas) |
 | Rafael García | Tester | [Rafags04](https://github.com/Rafags04) |
 
