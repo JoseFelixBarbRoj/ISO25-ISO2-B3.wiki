@@ -30,3 +30,37 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 [<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/c6e3dffd-a3a1-4b82-8246-1d67c4706bc8" />](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/blob/82621175f42ac6c890cfd58b3280053c88271df9/diagramas/Analisis/it6/Proyecto_DCU_RF6.vpp)
 
 Proyecto_DCU_RF6.vpp
+
+## 🎨 3. Diagramas de diseño
+
+A continuación, se mostrarán los diagramas de clases y de secuencia del cliente y servidor correspondientes al requisito funcional de la iteración 6:
+
+-Diagrama de clases del cliente.  
+Objetivo: Representar las clases concretas del cliente.
+
+<img width="783" height="314" alt="image" src="https://github.com/user-attachments/assets/edc399f8-4903-4e33-96c4-db0969ea4121" />
+
+-Diagrama de clases del servidor.
+Objetivo: Mostrar las clases concretas del servidor.
+
+<img width="871" height="281" alt="image" src="https://github.com/user-attachments/assets/307b59fb-b6bb-44f0-80ea-b095a58f447f" />
+
+-Diagrama de secuencia del cliente.  
+Objetivo: Representar la secuencia de acciones concretas del cliente.
+
+<img width="723" height="491" alt="image" src="https://github.com/user-attachments/assets/c3cf388b-0613-413a-a916-50cead5a51ab" />
+
+-Diagrama de secuencia del servidor.  
+Objetivo: Mostrar la secuencia de acciones concretas del servidor.
+
+<img width="706" height="426" alt="image" src="https://github.com/user-attachments/assets/3fd5ef04-7425-46ee-9e48-676566a8b61b" />
+
+-Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it6/iteracion6Cliente.vpp)
+
+iteracion6Cliente.vpp
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it6/iteracion6Servidor.vpp)
+
+iteracion6Servidor.vpp
