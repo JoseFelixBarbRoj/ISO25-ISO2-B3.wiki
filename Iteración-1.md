@@ -34,7 +34,7 @@ Objetivo: Mostrar cómo los componentes del servidor colaboran para validar la a
 
 -Proyecto .vpp:
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23301509/Proyecto_DCU_RF1.zip)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/blob/1928b4c045096e111bb41c49f9541be04c4f9b78/diagramas/Analisis/it1/Proyecto_DCU_RF1.vpp)
 
 Proyecto_DCU_RF1.zip
 
