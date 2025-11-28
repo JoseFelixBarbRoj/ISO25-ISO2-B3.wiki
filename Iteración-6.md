@@ -8,6 +8,7 @@ Este requisito se corresponde con el caso de uso CD6 tal y como se planificó y 
 
 ## **🧩2. Diagramas de análisis**
 A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 6:
+
 -Diagrama casos de uso del cliente. Objetivo: Mostrar cómo el estudiante/docente interactúa con el cliente para gestionar su historial de préstamos.
 
 <img width="458" height="281" alt="RF6_EC" src="https://github.com/user-attachments/assets/4c059e6f-e186-458b-99b0-bc71f44cc4e9" />
@@ -26,6 +27,6 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Proyecto .vpp:
  
-<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/c6e3dffd-a3a1-4b82-8246-1d67c4706bc8" />
+[<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/c6e3dffd-a3a1-4b82-8246-1d67c4706bc8" />](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/blob/82621175f42ac6c890cfd58b3280053c88271df9/diagramas/Analisis/it6/Proyecto_DCU_RF6.vpp)
 
 Proyecto_DCU_RF6.vpp
