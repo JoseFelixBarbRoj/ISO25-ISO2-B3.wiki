@@ -58,12 +58,15 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 <img width="789" height="416" alt="image" src="https://github.com/user-attachments/assets/0baf463e-ad5e-49d3-ab0e-2b9a678ef14a" />
 
--Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+-Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it2/iteracion2Cliente.vpp)
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23555025/Diagramas_design_it2.zip)
+iteracion2Cliente.vpp
 
-Diagramas_design_it2.zip
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it2/iteracion2Servidor.vpp)
+
+iteracion2Servidor.vpp
 
 ## 💼 4. Implementación
 
