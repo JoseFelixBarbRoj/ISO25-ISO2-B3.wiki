@@ -56,11 +56,15 @@ Objetivo: Mostrar la secuencia de acciones concretas del servidor.
 
 <img width="1067" height="475" alt="image" src="https://github.com/user-attachments/assets/c1cb369f-7f9c-46a9-b750-3a55d98e20e7" />
 
--Proyecto .vpp(Archivo .zip con dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+-Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
 
-[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/user-attachments/files/23651476/Diagramas_design_it4.zip)
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it4/iteracion4Cliente.vpp)
 
-Diagramas_design_it4.zip
+iteracion5Cliente.vpp
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it4/iteracion4Servidor.vpp)
+
+iteracion5Servidor.vpp
 
 ## 💼 4. Implementación
 
