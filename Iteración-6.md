@@ -27,7 +27,7 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Proyecto .vpp:
  
-[<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/c6e3dffd-a3a1-4b82-8246-1d67c4706bc8" />](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/blob/82621175f42ac6c890cfd58b3280053c88271df9/diagramas/Analisis/it6/Proyecto_DCU_RF6.vpp)
+[<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/c6e3dffd-a3a1-4b82-8246-1d67c4706bc8" />](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Analisis/it6/Proyecto_DCU_RF6.vpp)
 
 Proyecto_DCU_RF6.vpp
 
