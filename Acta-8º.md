@@ -16,19 +16,19 @@
 ## Issues
 
 ### Issues completados en Iteración 5
-- #33
-- #34
-- #35
-- #36
-- #37
+- [#33](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/33)
+- [#34](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/34)
+- [#35](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/35)
+- [#36](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/36)
+- [#37](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/37)
 
 ### Nuevos Issues creados para Iteración 6
 *(Añadir enlaces reales cuando estén disponibles)*  
-- #39
-- #41
-- #42
-- #43
-- #44 
+- [#39](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/39)
+- [#40](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/40)
+- [#41](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/41)
+- [#42](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/42)
+- [#43](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/43) 
 
 ---
 
