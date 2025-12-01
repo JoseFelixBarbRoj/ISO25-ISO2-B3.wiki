@@ -64,3 +64,31 @@ iteracion6Cliente.vpp
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it6/iteracion6Servidor.vpp)
 
 iteracion6Servidor.vpp
+
+## 💼 4. Implementación
+
+A continuación se explica como los implementadores han desarrollado la iteracion 6
+
+Se ha añadido un nuevo módulo de Maven con nombre it6, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages.
+
+Clases añadidas en la iteración 6:
+
+`Cliente`
+
+> Control_historial.java
+
+> Usuario.java
+
+> Proxy.java
+
+> IU_historial_prestamos.java
+
+`Servidor`
+
+> Control_historial.java
+
+> Historial_prestamo.java
+
+> Agente.java
+
+> IU_historial.java
