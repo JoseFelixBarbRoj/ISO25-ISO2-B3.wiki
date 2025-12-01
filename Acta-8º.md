@@ -16,17 +16,19 @@
 ## Issues
 
 ### Issues completados en Iteración 5
-*(Añadir enlaces reales cuando estén disponibles)*  
-- Issue IT5-1  
-- Issue IT5-2  
-- Issue IT5-3  
-- Issue IT5-4  
+- #33
+- #34
+- #35
+- #36
+- #37
 
 ### Nuevos Issues creados para Iteración 6
 *(Añadir enlaces reales cuando estén disponibles)*  
-- Issue IT6-1  
-- Issue IT6-2  
-- Issue IT6-3  
+- #39
+- #41
+- #42
+- #43
+- #44 
 
 ---
 
