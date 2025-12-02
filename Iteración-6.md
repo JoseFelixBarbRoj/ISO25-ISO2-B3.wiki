@@ -92,3 +92,13 @@ Clases añadidas en la iteración 6:
 > Agente.java
 
 > IU_historial.java
+
+## 🧪 5. Testing
+<img width="1268" height="510" alt="image" src="https://github.com/user-attachments/assets/4130f86b-e258-4351-8eec-a9c0d9bd8bfd" />
+
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="739" height="134" alt="image" src="https://github.com/user-attachments/assets/b68b8101-cb08-468e-a82c-13d9aa2e2d02" />
+
+La build finalizó con BUILD SUCCESS, se generó el artefacto `it6-0.6.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -it6-0.6.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
