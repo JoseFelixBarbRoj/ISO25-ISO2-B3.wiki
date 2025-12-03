@@ -12,7 +12,7 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo los estudiantes o docentes interactúan desde el cliente para solicitar materiales bibliográficos, distinguiendo entre solicitudes genéricas y específicas.
 
-<img width="619" height="314" alt="RF7_EC" src="https://github.com/user-attachments/assets/42fd1edf-80af-4df6-a8ce-fdb13e3e7a62" />
+<img width="1063" height="319" alt="RF7_EC" src="https://github.com/user-attachments/assets/42fd1edf-80af-4df6-a8ce-fdb13e3e7a62" />
 
 -Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el servidor procesa las solicitudes de adquisición de material bibliográfico, sean genéricos o específicos.
 
