@@ -94,3 +94,13 @@ Clases añadidas en la iteración 7:
 > Agente.java
 
 > IU_registro_solicitud.java
+
+## 🧪 5. Testing
+<img width="1153" height="415" alt="image" src="https://github.com/user-attachments/assets/6ee19ecc-add9-4247-8aab-9a6bb5a6ae24" />
+
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="647" height="109" alt="image" src="https://github.com/user-attachments/assets/d5f6bcaa-5aba-45eb-bfab-0a6a367391bf" />
+
+La build finalizó con BUILD SUCCESS, se generó el artefacto `it7-0.7.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it7-0.7.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
