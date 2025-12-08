@@ -6,6 +6,8 @@ En la iteración 8 se implementará por completo el siguiente requisito funciona
 
 Este requisito se corresponde con el caso de uso CDU8 tal y como se planificó y especificó en la fase de inicio (iteración 0).
 
+## **🧩2. Diagramas de análisis**
+
 A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 8:
 
 -Diagrama casos de uso del cliente. Objetivo: Representar cómo el estudiante/docente interactúa desde el cliente para recibir y gestionar notificaciones relacionadas con préstamos y reservas.
