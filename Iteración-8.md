@@ -32,3 +32,38 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 
 Proyecto_DCU_RF8.vpp
 
+## 🎨 3. Diagramas de diseño
+
+A continuación, se mostrarán los diagramas de clases y de secuencia del cliente y servidor correspondientes al requisito funcional de la iteración 8:
+
+-Diagrama de clases del cliente.  
+Objetivo: Representar las clases concretas del cliente.
+
+<img width="695" height="235" alt="image" src="https://github.com/user-attachments/assets/11fff1f0-f75b-4f73-b0cc-4f9c53573a32" />
+
+-Diagrama de clases del servidor.
+Objetivo: Mostrar las clases concretas del servidor.
+
+<img width="692" height="228" alt="image" src="https://github.com/user-attachments/assets/5f41d4e9-7a95-4084-81a3-749caf7186de" />
+
+-Diagrama de secuencia del cliente.  
+Objetivo: Representar la secuencia de acciones concretas del cliente.
+
+<img width="648" height="314" alt="image" src="https://github.com/user-attachments/assets/6e3b3f03-71b0-4609-946f-56dad946479c" />
+
+-Diagrama de secuencia del servidor.  
+Objetivo: Mostrar la secuencia de acciones concretas del servidor.
+
+<img width="676" height="276" alt="image" src="https://github.com/user-attachments/assets/a9eaf80f-ed11-4ae8-bfd1-34af4f6bb4f8" />
+
+-Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it7/iteracion7Cliente.vpp)
+
+iteracion7Cliente.vpp
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it7/iteracion7Servidor.vpp)
+
+iteracion7Servidor.vpp
+
+
