@@ -66,4 +66,30 @@ iteracion8Cliente.vpp
 
 iteracion8Servidor.vpp
 
+## 💼 4. Implementación
 
+A continuación se explica como los implementadores han desarrollado la iteración 8
+
+Se ha añadido un nuevo módulo de Maven con nombre it8, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages.
+
+Clases añadidas en la iteración 8:
+
+`Cliente`
+
+> Control_notificaciones.java
+
+> Usuario.java
+
+> Proxy.java
+
+> IU_notificaciones.java
+
+`Servidor`
+
+> Control_notif.java
+
+> Notificaciones.java
+
+> Agente.java
+
+> IU_enviar_notificaciones.java
