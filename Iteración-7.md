@@ -66,7 +66,6 @@ iteracion7Cliente.vpp
 
 iteracion7Servidor.vpp
 
-
 ## 💼 4. Implementación
 
 A continuación se explica como los implementadores han desarrollado la iteracion 7
