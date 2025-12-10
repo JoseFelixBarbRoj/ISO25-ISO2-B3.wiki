@@ -15,9 +15,19 @@
 
 ## Issues
 
-### Issues completados en Iteraciones 7 y 8  
-*(Añadir enlaces reales cuando corresponda)*  
-- *(Lista de issues completados)*
+### Issues completados en Iteraciones 7  
+- [#45](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/45)
+- [#46](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/46)
+- [#47](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/47)
+- [#48](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/48)
+- [#49](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/49)
+
+### Issues completados en Iteraciones 8  
+- [#51](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/51)
+- [#52](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/52)
+- [#53](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/53)
+- [#54](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/54)
+- [#55](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/55)
 
 ---
 
