@@ -93,3 +93,13 @@ Clases añadidas en la iteración 8:
 > Agente.java
 
 > IU_enviar_notificaciones.java
+
+## 🧪 5. Testing
+<img width="1195" height="418" alt="image" src="https://github.com/user-attachments/assets/0f920903-487b-41f1-bc8c-3fd60a9de2ec" />
+
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="644" height="110" alt="image" src="https://github.com/user-attachments/assets/94d2e80b-7e99-4b79-ac85-074a3d4493b2" />
+
+La build finalizó con BUILD SUCCESS, se generó el artefacto `it8-0.8.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it8-0.8.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
