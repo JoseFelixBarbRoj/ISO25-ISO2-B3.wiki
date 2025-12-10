@@ -1,6 +1,6 @@
 # Reunión – Miércoles 10 de diciembre de 2025 – 11:20
 
-**Asistencia:** ausencia justificada de **Rafa**
+**Asistencia:** retraso justificado de **Rafa**
 
 ---
 
