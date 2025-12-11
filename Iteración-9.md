@@ -31,3 +31,37 @@ A continuación, se mostrarán los diagramas de casos de uso y clases de anális
 [<img width="113" height="126" alt="Imagen_vpp" src="https://github.com/user-attachments/assets/89176a89-dbda-402f-9ceb-d8a5560ed22d" />](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Analisis/it9/Proyecto_DCU_RF9.vpp)
 
 Proyecto_DCU_RF9.vpp
+
+## 🎨 3. Diagramas de diseño
+
+A continuación, se mostrarán los diagramas de clases y de secuencia del cliente y servidor correspondientes al requisito funcional de la iteración 9:
+
+-Diagrama de clases del cliente.  
+Objetivo: Representar las clases concretas del cliente.
+
+<img width="834" height="246" alt="image" src="https://github.com/user-attachments/assets/7ee48326-a81f-4299-8911-b8cd8d84d2a0" />
+
+-Diagrama de clases del servidor.
+Objetivo: Mostrar las clases concretas del servidor.
+
+<img width="677" height="247" alt="image" src="https://github.com/user-attachments/assets/4328a871-8e00-4f20-8f83-27fce3919936" />
+
+-Diagrama de secuencia del cliente.  
+Objetivo: Representar la secuencia de acciones concretas del cliente.
+
+<img width="664" height="272" alt="image" src="https://github.com/user-attachments/assets/a5ab32ab-5e84-4961-a4eb-185d9e218407" />
+
+-Diagrama de secuencia del servidor.  
+Objetivo: Mostrar la secuencia de acciones concretas del servidor.
+
+<img width="591" height="275" alt="image" src="https://github.com/user-attachments/assets/9ef41c51-a114-4cb0-89e6-ce54b2f423e4" />
+
+-Proyectos .vpp(dos archivos .vpp correspondientes uno a cliente y otro a servidor, en cada uno están los diagramas de clases y de secuencia de cada uno, es decir dos diagramas por archivo):
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it9/iteracion9Cliente.vpp)
+
+iteracion9Cliente.vpp
+
+[<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it9/iteracion9Servidor.vpp)
+
+iteracion9Servidor.vpp
