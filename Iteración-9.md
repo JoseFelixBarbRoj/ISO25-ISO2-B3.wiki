@@ -8,23 +8,23 @@ Este requisito se corresponde con el caso de uso CDU9 tal y como se planificó y
 
 ## **🧩2. Diagramas de análisis**
 
-A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 8:
+A continuación, se mostrarán los diagramas de casos de uso y clases de análisis del cliente/servidor correspondiente al requisito funcional de la iteración 9:
 
--Diagrama casos de uso del cliente. Objetivo: Representar cómo el estudiante/docente interactúa desde el cliente para recibir y gestionar notificaciones relacionadas con préstamos y reservas.
+-Diagrama casos de uso del cliente. Objetivo: Mostrar cómo el estudiante/docente interactúa desde el cliente para solicitar la reserva de espacios físicos.
 
-<img width="467" height="249" alt="RF8_EC" src="https://github.com/user-attachments/assets/84e91399-d512-4ae1-bc51-9b9c45c6ca28" />
+<img width="396" height="257" alt="RF9_EC" src="https://github.com/user-attachments/assets/1ea5c9ac-1a01-4fc6-adff-0e627ffb45cd" />
 
--Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el servidor gestiona y envía notificaciones automáticas de vencimientos y disponibilidades.
+-Diagrama casos de uso del servidor. Objetivo: Mostrar cómo el servidor gestiona las solicitudes para reservar espacios físicos de la biblioteca.
 
-<img width="616" height="237" alt="RF8_ES" src="https://github.com/user-attachments/assets/a59734a2-d684-4fd4-bf6c-2ba6e1d81d34" />
+<img width="513" height="275" alt="RF9_ES" src="https://github.com/user-attachments/assets/74d0d5c6-bdab-4db2-9ef2-2ffd3f2011f5" />
 
--Diagrama de clases de análisis del cliente. Objetivo: Mostrar la interacción de los componentes del cliente para recibir y mostrar notificaciones al usuario.
+-Diagrama de clases de análisis del cliente. Objetivo: Mostrar los componentes del cliente involucrados en la gestión y envío de solicitudes de reserva de espacios.
 
-<img width="632" height="157" alt="RF8_DC" src="https://github.com/user-attachments/assets/86a8bc2e-bc78-475e-9f3a-2d0cb06c3860" />
+<img width="640" height="92" alt="RF9_DC" src="https://github.com/user-attachments/assets/33f749fc-8ebd-4cf8-8057-e78c81cb0a4b" />
 
--Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo el servidor genera y envía notificaciones de manera automática o programada.
+-Diagrama de clases de análisis del servidor. Objetivo: Mostrar cómo los componentes del servidor gestionan las solicitudes para reservar espacios físicos.
 
-<img width="627" height="125" alt="RF8_DS" src="https://github.com/user-attachments/assets/4f524e87-3736-4aa7-98e8-4e132fddcdde" />
+<img width="609" height="108" alt="RF9_DS" src="https://github.com/user-attachments/assets/57e4b495-d29c-496f-ab88-6956a46da87c" />
 
 -Proyecto .vpp: 
  
