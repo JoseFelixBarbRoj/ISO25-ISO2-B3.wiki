@@ -65,3 +65,31 @@ iteracion9Cliente.vpp
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it9/iteracion9Servidor.vpp)
 
 iteracion9Servidor.vpp
+
+## 💼 4. Implementación
+
+A continuación se explica como los implementadores han desarrollado la iteración 9
+
+Se ha añadido un nuevo módulo de Maven con nombre it9, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages.
+
+Clases añadidas en la iteración 9:
+
+`Cliente`
+
+> Control_reserva_sala.java
+
+> Usuario.java
+
+> Proxy.java
+
+> IU_reserva_sala.java
+
+`Servidor`
+
+> Control_reserva.java
+
+> Reserva.java
+
+> Agente.java
+
+> IU_gestion_reserva.java
