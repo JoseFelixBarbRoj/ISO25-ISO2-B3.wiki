@@ -93,3 +93,13 @@ Clases añadidas en la iteración 9:
 > Agente.java
 
 > IU_gestion_reserva.java
+
+## 🧪 5. Testing
+<img width="1113" height="413" alt="image" src="https://github.com/user-attachments/assets/76fbe587-c94a-48bd-8820-d222dca16215" />
+
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="645" height="110" alt="image" src="https://github.com/user-attachments/assets/de67b945-b240-4dc3-8a0f-f44a6904b6e1" />
+
+La build finalizó con BUILD SUCCESS, se generó el artefacto `it9-0.9.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it9-0.9.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
