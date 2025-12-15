@@ -49,7 +49,7 @@ Objetivo: Mostrar las clases concretas del servidor.
 -Diagrama de secuencia del cliente.  
 Objetivo: Representar la secuencia de acciones concretas del cliente.
 
-<img width="634" height="282" alt="image" src="https://github.com/user-attachments/assets/e173c07c-f457-452d-a272-9fad652a05a2" />
+<img width="644" height="310" alt="image" src="https://github.com/user-attachments/assets/1b7d4cd6-a4ab-4fa2-8ef5-a890917be9a0" />
 
 -Diagrama de secuencia del servidor.  
 Objetivo: Mostrar la secuencia de acciones concretas del servidor.
