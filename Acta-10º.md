@@ -14,7 +14,7 @@
 ## Issues
 
 - El **coordinador** enviará **mañana** los nuevos issues correspondientes a la siguiente fase de trabajo.
-- A lo largo del día de hoy, el coordinador abrirá un **issue asignado al coordinador** para la corrección de **defectos menores** detectados en los **diagramas de diseño** de las **iteraciones 7 y 9**.
+- A lo largo del día de hoy, el coordinador abrirá un **(issue)[https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/63] asignado al diseñador** para la corrección de **defectos menores** detectados en los **diagramas de diseño** de las **iteraciones 7 y 9**.
 
 ---
 
