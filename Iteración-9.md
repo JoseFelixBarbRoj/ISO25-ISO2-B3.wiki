@@ -39,7 +39,7 @@ A continuación, se mostrarán los diagramas de clases y de secuencia del client
 -Diagrama de clases del cliente.  
 Objetivo: Representar las clases concretas del cliente.
 
-<img width="834" height="246" alt="image" src="https://github.com/user-attachments/assets/7ee48326-a81f-4299-8911-b8cd8d84d2a0" />
+<img width="826" height="277" alt="image" src="https://github.com/user-attachments/assets/a4e8df9c-66f3-4e24-aa77-ac7e4c99b250" />
 
 -Diagrama de clases del servidor.
 Objetivo: Mostrar las clases concretas del servidor.
@@ -49,7 +49,7 @@ Objetivo: Mostrar las clases concretas del servidor.
 -Diagrama de secuencia del cliente.  
 Objetivo: Representar la secuencia de acciones concretas del cliente.
 
-<img width="664" height="272" alt="image" src="https://github.com/user-attachments/assets/a5ab32ab-5e84-4961-a4eb-185d9e218407" />
+<img width="662" height="292" alt="image" src="https://github.com/user-attachments/assets/34488ab5-29e4-4788-9e68-e6ce20f73e25" />
 
 -Diagrama de secuencia del servidor.  
 Objetivo: Mostrar la secuencia de acciones concretas del servidor.
