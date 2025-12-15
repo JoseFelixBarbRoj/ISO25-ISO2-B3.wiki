@@ -1,0 +1,23 @@
+# Reunión – Lunes 15 de diciembre de 2025 – 09:30
+
+**Asistencia:** ausencia de **José Antonio**
+
+---
+
+## Seguimiento de Iteraciones
+
+- La **iteración 9** se encuentra completamente finalizada.
+- No se han producido **problemas ni incidencias** durante su desarrollo.
+
+---
+
+## Issues
+
+- El **coordinador** enviará **mañana** los nuevos issues correspondientes a la siguiente fase de trabajo.
+- A lo largo del día de hoy, el coordinador abrirá un **issue asignado al coordinador** para la corrección de **defectos menores** detectados en los **diagramas de diseño** de las **iteraciones 7 y 9**.
+
+---
+
+## Notas adicionales
+
+- El equipo mantiene el ritmo de trabajo habitual y no considera necesarios ajustes en la planificación actual.
