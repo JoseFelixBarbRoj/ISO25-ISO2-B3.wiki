@@ -18,6 +18,16 @@
 
 ---
 
+## Issues de la iteracion 9 (completada)
+
+-[#57](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/57)
+-[#58](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/58)
+-[#59](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/59)
+-[#60](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/60)
+-[#61](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/61)
+
+---
+
 ## Notas adicionales
 
 - El equipo mantiene el ritmo de trabajo habitual y no considera necesarios ajustes en la planificación actual.
