@@ -93,3 +93,13 @@ Clases añadidas en la iteración 10:
 > Agente.java
 
 > IU_gestion_h.java
+
+## 🧪 5. Testing
+<img width="1118" height="418" alt="image" src="https://github.com/user-attachments/assets/d158a371-d188-48d5-8b41-d6537ebeca7e" />
+
+Se realizó la validación técnica del módulo mediante Maven. Se ejecutó primero el ciclo completo `mvn clean verify`, que incluye la compilación del código fuente y la ejecución automática de las pruebas unitarias.
+
+## 🛠️ 6. Construcción
+<img width="648" height="107" alt="image" src="https://github.com/user-attachments/assets/97755e12-c817-4159-bcc7-67b68d8c47bf" />
+
+La build finalizó con BUILD SUCCESS, se generó el artefacto `it10-0.10.0-SNAPSHOT.jar` en la carpeta `target/` y se comprobó que el `.jar` se ejecutaba correctamente mediante `java -jar it10-0.10.0-SNAPSHOT.jar`. Finalmente, se lanzó `mvn clean install` para construir e instalar el módulo en el repositorio local, dejando el proyecto preparado para el resto de las iteraciones.
