@@ -65,3 +65,31 @@ iteracion10Cliente.vpp
 [<img width="113" height="126" src="https://github.com/user-attachments/assets/17b54608-09fc-4806-b7ae-ce58223ed119" width="70"/>](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/raw/refs/heads/develop/diagramas/Dise%C3%B1o/it10/iteracion10Servidor.vpp)
 
 iteracion10Servidor.vpp
+
+## 💼 4. Implementación
+
+A continuación se explica como los implementadores han desarrollado la iteración 10
+
+Se ha añadido un nuevo módulo de Maven con nombre it10, este genera automáticamente la estructura del nuevo módulo, después se añaden las clases en sus respectivos packages.
+
+Clases añadidas en la iteración 10:
+
+`Cliente`
+
+> Control_soli_h.java
+
+> Usuario.java
+
+> Proxy.java
+
+> IU_solicitud_h.java
+
+`Servidor`
+
+> Control_prestamos_h.java
+
+> Prestamos_h.java
+
+> Agente.java
+
+> IU_gestion_h.java
