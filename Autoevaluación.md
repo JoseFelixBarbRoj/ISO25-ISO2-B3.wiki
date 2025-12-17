@@ -55,23 +55,8 @@ Esta traza demuestra el correcto seguimiento del proceso desde el requisito hast
 
 ---
 
-## 3. Autoevaluación personal
 
-### Nota individual
-A nivel personal, considero que mi aportación al proyecto merece una **nota positiva acorde al esfuerzo realizado**, ya que he cumplido con las tareas asignadas, he participado en las reuniones y he colaborado activamente en la mejora del proyecto.
-
-### Aprendizaje y mejora personal
-Durante el desarrollo del proyecto he aprendido a:
-
-- Trabajar por **iteraciones** siguiendo una planificación realista.
-- Aplicar **GitFlow** de forma práctica.
-- Configurar y resolver problemas reales con **Maven**.
-- Mantener una **documentación continua y trazable**.
-- Mejorar la **comunicación y coordinación** dentro de un equipo de desarrollo.
-
----
-
-## 4. Evaluación de la asignatura
+## 3. Evaluación de la asignatura
 
 La asignatura ha resultado **exigente pero muy formativa**.
 
@@ -88,7 +73,7 @@ En general, es una asignatura muy útil para comprender el desarrollo completo d
 
 ---
 
-## 5. Consejos para los alumnos del año que viene
+## 4. Consejos para los alumnos del año que viene
 
 - Definid bien los **roles desde el principio**.
 - Cuidar la **comunicación** es fundamental.
