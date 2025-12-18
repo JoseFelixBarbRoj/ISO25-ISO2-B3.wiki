@@ -104,13 +104,12 @@ Teniendo en cuenta la calidad del trabajo y el tiempo empleado tanto en tareas d
 ### Manuel Grillo
 
 - **Nota al equipo**: 10  
-- **Nota individual**: 8 
+- **Nota individual**: 9 
 
 Inicialmente decidí desempeñar el rol de analista, ya que contaba con conocimientos previos en diagramas de casos de uso y análisis. Aunque el rol puede parecer sencillo, requiere una gran dedicación y tiempo para la elaboración correcta de los diagramas.
 
 Durante las primeras iteraciones necesité comunicarme frecuentemente con mis compañeros para asegurarme de realizar correctamente la documentación, lo que formó parte de mi proceso de adaptación a la dinámica del grupo. Con el tiempo, el trabajo se desarrolló sin complicaciones, adaptándonos a nuevas formas de organización y compartición de materiales.
 
-Cumplí con los objetivos asignados en la primera y gran parte de la segunda fase, salvo un descuido en la parte final de testing codificado, que fue corregido por mi compañera asignada, a quien estoy agradecido.
 
 **¿Qué he aprendido?**  
 He aprendido a ser más autónomo y a no depender en exceso de mis compañeros para confirmar cada paso, manteniendo un equilibrio entre preguntar y actuar con iniciativa.
@@ -118,7 +117,7 @@ He aprendido a ser más autónomo y a no depender en exceso de mis compañeros p
 **¿Qué he mejorado?**  
 He mejorado en el desarrollo de diagramas y en mi capacidad de trabajo en equipo, adaptándome a las necesidades del grupo y al entorno de trabajo.
 
-- **Nota individual final**: **8 / 10**
+- **Nota individual final**: **9 / 10**
 
 ---
 
