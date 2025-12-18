@@ -56,7 +56,7 @@ Esta traza demuestra el correcto seguimiento del proceso desde el requisito hast
 ---
 
 
-## 3. Evaluación de la asignatura
+## 4. Evaluación de la asignatura
 
 La asignatura ha resultado **exigente pero muy formativa**.
 
@@ -73,7 +73,7 @@ En general, es una asignatura muy útil para comprender el desarrollo completo d
 
 ---
 
-## 4. Consejos para los alumnos del año que viene
+## 5. Consejos para los alumnos del año que viene
 
 - Definid bien los **roles desde el principio**.
 - Cuidar la **comunicación** es fundamental.
