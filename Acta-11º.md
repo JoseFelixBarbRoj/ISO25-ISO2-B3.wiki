@@ -19,12 +19,12 @@
 
 ### Issues de la iteración 9 (completada)
 
-- #63  
-- #64  
-- #65  
-- #66  
-- #67  
-- #68  
+- [#63](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/63)  
+- [#64](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/64)    
+- [#65](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/65)   
+- [#66](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/66)   
+- [#67](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/67)   
+- [#68](https://github.com/JoseFelixBarbRoj/ISO25-ISO2-B3/issues/68)    
 
 ---
 
