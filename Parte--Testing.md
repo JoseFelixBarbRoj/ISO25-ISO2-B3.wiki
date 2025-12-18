@@ -8,7 +8,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada documento
 
 ---
 
-[<img src="https://pngimg.com/uploads/github/github_PNG80.png" alt="Reunión 2" width="150"/>](https://github.com/Rafags04/ISO2-2025-GrupoB03-Testing-P2)  
+[<img src="https://pngimg.com/uploads/github/github_PNG80.png" alt="Reunión 2" width="150"/>](https://github.com/Rafags04/ISO2-2025GrupoB.03-Testing-P2)  
 **ISO2-2025-GrupoB03-Testing-P2**  
 
 ---
