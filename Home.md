@@ -45,11 +45,11 @@ Aquí encontrarás toda la información relacionada con la planificación, desar
 
 ## 🔗 Repositorios del Proyecto
 
-| Módulo | Descripción | Enlace |
-|--------|--------------|--------|
-| Repo 1 | ... | ... |
-| Repo 2 | ... | ... |
-| Repo 3 | ... | ... |
+| Módulo | Enlace |
+|--------|--------|
+| Repo 1 | [ISO2-2025-GrupoB03-Testing-P1](https://github.com/JoseFelixBarbRoj/ISO2-2025-GrupoB.03-Testing-P1)   |
+| Repo 2 | [ISO2-2025-GrupoB03-Testing-P2](https://github.com/Rafags04/ISO2-2025-GrupoB03-Testing-P2) |
+| Repo 3 | [ISO2-2025-GrupoB03-Testing-P3](https://github.com/DarioLopez6/ISO2-2025-GrupoB03-Testing-P3 |
 
 ---
 
