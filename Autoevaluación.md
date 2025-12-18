@@ -6,8 +6,11 @@
 Al comienzo del proyecto, durante la reunión del **15 de octubre**, se definieron los **roles principales** del equipo, lo que permitió repartir responsabilidades de forma clara desde el inicio. Se asignaron roles de gestión (captura de requisitos, análisis, diseño, implementación y testing), lo que ayudó a estructurar el trabajo y evitar solapamientos. En esta fase comenzaron también la definición de **supuestos** y **requisitos**, sentando la base del desarrollo.
 
 En la reunión del **20 de octubre** se detectó como principal problema la **falta de comunicación** dentro del equipo. Para corregirlo, se acordaron normas claras de colaboración y seguimiento entre compañeros, fomentando la ayuda mutua y la continuidad del trabajo.  
-A nivel técnico, se estableció el uso de **GitHub con GitFlow**, la estructura de ramas (`master`, `develop` y ramas `feature`) y la **configuración Maven** con un `pom.xml` padre y una estructura cliente-servidor bien definida. También se reforzó la importancia de mantener la **Wiki actualizada y con un formato profesional**.
 
+A nivel técnico, se estableció el uso de **GitHub con GitFlow**, la estructura de ramas (`master`, `develop` y ramas `feature`) y la **configuración Maven** con un `pom.xml` padre y una estructura cliente-servidor bien definida. También se reforzó la importancia de mantener la **Wiki actualizada y con un formato profesional**.
+---
+priero fase de inicio it0, fase elaboracion 1-4 y resto contruccion
+---
 ### Primeras iteraciones y ajustes técnicos (finales de octubre – noviembre)
 El **27 de octubre** se confirmó el correcto funcionamiento de **Maven**, la estructura del proyecto y el esquema de ramificación en GitHub. Esto fue clave para evitar problemas posteriores de compilación y dependencias.
 
@@ -34,12 +37,11 @@ En la fase final se propuso un sistema de **evaluación interna anónima**, refl
 
 ## 2. Autoevaluación como grupo
 
-Consideramos que el trabajo del grupo merece una **nota alta (notable–sobresaliente)** debido a:
+Consideramos que el trabajo del grupo merece una **nota alta 9.83** debido a:
 
 - Buena **organización y reparto de roles**.
 - Capacidad de **adaptación** ante problemas de comunicación y errores técnicos.
 - Uso correcto de **GitHub, GitFlow, Maven y la Wiki**.
-- Mejora progresiva en la calidad del código, commits y documentación.
 - Finalización de las iteraciones finales sin incidencias.
 
 ### Traza de un requisito funcional
@@ -55,6 +57,36 @@ Esta traza demuestra el correcto seguimiento del proceso desde el requisito hast
 
 ---
 
+## 3. Autoevalución personal
+
+A contiunación cada integrante dará una pequeña evaluación personal:
+
+-Jose Felix:
+
+Nota que da al equipo 10
+Nota individual 10
+Lo que mas he aprendido y a su vez lo mas complicado a sido darle independencia a cada mienbro del equipo, siendo yo el coordinador. Es dificil mantener un balance adecuado que garantice que cada integrante pueda trabajr por separado pero teniendo una vision común del proyecto.
+
+-Jose Antonio:
+
+Nota del equipo 10
+Nota individual 9.75
+Al principio me costto entender la dinamica del grupo, unque considero que h etenudo un gran avannze a lo largo del trabajo y me he ayudado para conseguir una mejor percepcion sobre el trabajo en equipo, sobre la asignatura y sobre la herramientas utilizadas.
+
+-Akil:
+
+-Rafael:
+
+-Manuel:
+
+-Darío: 
+
+Nota del equipo 10
+Nota individual 10
+Lo que más he aprendido es a usar maven, me arrepiento de no aberlo usado antes. Ojala no se acabara el proyecto.
+
+---
+
 
 ## 4. Evaluación de la asignatura
 
@@ -66,7 +98,7 @@ La asignatura ha resultado **exigente pero muy formativa**.
 - Importancia de la planificación, la calidad y la documentación.
 
 **Aspectos mejorables:**
-- Mayor orientación inicial para evitar errores en las primeras iteraciones.
+- Mayor orientación inicial para evitar errores o malentendidos.
 - Ajustar la carga de trabajo al comienzo del proyecto.
 
 En general, es una asignatura muy útil para comprender el desarrollo completo de un proyecto software.
