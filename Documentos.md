@@ -34,13 +34,10 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 
 ---
 
-[<img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="PDF" width="70"/>](https://github.com/user-attachments/files/23289404/GestionConfiguracion.pdf)
+[<img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="PDF" width="70"/>](https://github.com/user-attachments/files/24293450/PlanGestConfiguracion.pdf)
+
 
 **Plan de gestión de configuración (.pdf)**
-
-
-
-[PlanGestConfiguracion.pdf](https://github.com/user-attachments/files/24293450/PlanGestConfiguracion.pdf)
 
 
 [🏠 Volver al Inicio](../Home)
