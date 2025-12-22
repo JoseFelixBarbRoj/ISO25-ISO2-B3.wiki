@@ -27,7 +27,7 @@ Haz clic en el icono correspondiente para abrir o descargar cada archivo 👇
 
 ---
 
-[<img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="PDF" width="70"/>](https://github.com/user-attachments/files/24293468/Politica.de.ramificacion.pdf)
+[<img src="https://cdn-icons-png.flaticon.com/512/337/337946.png" alt="PDF" width="70"/>](https://github.com/user-attachments/files/24293504/Politica.de.ramificacion.pdf)
 
 
 **Política de ramificación (.pdf)**  
